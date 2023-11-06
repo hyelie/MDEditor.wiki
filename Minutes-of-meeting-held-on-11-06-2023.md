@@ -36,6 +36,8 @@ IntelliJ does not have a plugin identical to the project we presented. Therefore
 ##### Brief Plan
 We decided to learn how to write IntelliJ plugin.
 
+We decided to make a simple template for our project until iteration 1.
+
 ## Deliverables by next meeting
 1. Next meeting : 11-08-2023 22:00 ~
 2. UI for our project
