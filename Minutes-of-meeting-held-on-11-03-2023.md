@@ -1,10 +1,10 @@
 ## Minutes of Meetings on [11-03-2023 16:00 ~ 17:00]
 Author : [Hyeil Jeong](@hyelie)
 
-##### Venue
+#### Venue
 Online Meeting with Zoom
 
-##### Members in Present
+#### Members in Present
 | Name         | Attendance |Role|
 | ------------ | ----------------- |-|
 | Hyeil Jeong  | O ||
@@ -21,13 +21,13 @@ Online Meeting with Zoom
 3. QnA
 
 ## Meeting Notes
-##### Project Idea
+#### Project Idea
 1. An extension that allows modifications to be reflected in real time, such as .md file Obsidian.
 2. Class dependency visualization
 
 Everyone liked markdown live editor.
 
-##### Grading
+#### Grading
 There is two parts, Software part and Process part. The ratio between these two is 50:50.
 - Software part : code itself.
 - Process part : wiki, specification, etc.
