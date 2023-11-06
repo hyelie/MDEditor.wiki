@@ -13,6 +13,8 @@
 - [Iteration 3](./Iteration-3-Progress-Report)
 
 #### Minutes of Meetings
+##### [Minutes of Meetings Template](Minutes-of-Meetings-Template)
+
 <details><summary>Iteration 1</summary>
 
 1. [Minutes of meeting held on 11-03-2023](./Minutes-of-meeting-held-on-11-03-2023)
