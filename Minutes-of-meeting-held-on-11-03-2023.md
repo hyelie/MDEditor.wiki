@@ -2,7 +2,7 @@
 Author : [Hyeil Jeong](@hyelie)
 
 #### Venue
-Online Meeting with Zoom
+Online Meeting with Microsoft Teams
 
 #### Members in Present
 | Name         | Attendance |Role|
