@@ -1,5 +1,5 @@
 ## Minutes of Meetings on [11-06-2023 21:00 ~ 22:05]
-Author : [Hyeil Jeoong](@hyelie)
+Author : [Hyeil Jeong](@hyelie)
 
 ##### Venue
 CSE building Deep Lounge
