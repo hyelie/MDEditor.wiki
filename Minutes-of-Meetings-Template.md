@@ -5,14 +5,14 @@ Author : [이름](@userid)
 장소에 관해 작성
 
 ##### Members in Present
-| Name         | Attendance & Role |
-| ------------ | ----------------- |
-| Hyeil Jeong  | O나 X로 표기, 필요 시 역할 작성 |
-| Donghun Shin |                   |
-| Minsu Sun    |                   |
-| Hawoo Jung   |                   |
-| Hyeonsik Ham |                   |
-| Yonghwan Kim |                   |
+| Name         | Attendance        | Role |
+| ------------ | ----------------- | ---- |
+| Hyeil Jeong  | O or X            |      |
+| Donghun Shin |                   |      |
+| Minsu Sun    |                   |      |
+| Hawoo Jung   |                   |      |
+| Hyeonsik Ham |                   |      |
+| Yonghwan Kim |                   |      |
 
 ## Agenda
 회의 주제에 관해 작성
