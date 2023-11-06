@@ -1,10 +1,10 @@
 ## Minutes of Meetings on [11-06-2023 21:00 ~ 22:05]
 Author : [Hyeil Jeong](@hyelie)
 
-##### Venue
+#### Venue
 CSE building Deep Lounge
 
-##### Members in Present
+#### Members in Present
 | Name         | Attendance        | Role |
 | ------------ | ----------------- | ---- |
 | Hyeil Jeong  | O           |      |
@@ -20,7 +20,7 @@ CSE building Deep Lounge
 3. Brief plan
 
 ## Meeting Notes
-##### Role Distribution
+#### Role Distribution
 | Responsibilities         | Period 1 | Period 2 |
 | ------------------------ | ---------- | - |
 | Team/development leader  | [Hyeli Jeong](@hyelie) | [Hyeonsik Ham](@hhs0515) |
@@ -28,12 +28,12 @@ CSE building Deep Lounge
 | Quality assurance leader | [Yonghwan Kim](@kyh102824) | [Hawoo Jung](@howru0321) |
 | Presenters               | [Minsu Sun](@poodding397) | [Donghun Shin](@sdh728) |
 
-##### Project Idea
+#### Project Idea
 Everyone find reference for this project, such as VS code extension of IntelliJ plugins.
 
 IntelliJ does not have a plugin identical to the project we presented. Therefore, we decided to proceed with this project. Also, IntelliJ plugin is based on java swing, we concluded that it could be implemented within 6 weeks.
 
-##### Brief Plan
+#### Brief Plan
 We decided to learn how to write IntelliJ plugin.
 
 We decided to make a simple template for our project until iteration 1.
