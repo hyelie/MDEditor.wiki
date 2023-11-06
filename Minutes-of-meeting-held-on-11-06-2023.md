@@ -41,3 +41,4 @@ We decided to make a simple template for our project until iteration 1.
 ## Deliverables by next meeting
 1. Next meeting : 11-08-2023 22:00 ~
 2. UI for our project
+3. Development policy such as branching rule, merge rule, milestone rule, issue rule, etc.
