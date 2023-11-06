@@ -11,10 +11,29 @@ Members
 Experiences
 -----------
 
-- person 1
-  - Java, IntelliJ IDEA, ...
-- person 2
-  - Java, IntelliJ IDEA, ...
+[Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728), [Minsu Sun](@minsusun), [Hyeonsik Ham] (@hhs0515), [Hawoo Jung], [Yonghwan Kim] (@kyh102824)
+
+- Hyeil Jeong
+  - Language : Java, IntelliJ IDEA, C/C++
+  - Framework : Node.js, Spring Boot
+  - IDE : Intellij IDEA, Visual Studio Code
+  - Tools : GCP, MySQL, Docker, Kubernetes, Jenkins
+- Donghun Shin
+  - Language : C/C++, Python, JAVA
+  - Framework : React, Nest.js
+  - DevOps: AWS
+- Minsu Sun
+  - Language : C/C++, Java, Python 3
+  - Framework : Flask, FastAPI, BeautifulSoup4, Selenium3
+- Hawoo Jung
+  - Language : C, C++, Java
+- Hyeonsik Ham
+  - Language : C, C++, Python, Java
+- Yonghwan Kim
+  - Language : C, C++, Java, Python
+  - Intellij, VSCode
+  - Flask
+
 
 
 Project Description
