@@ -1,4 +1,4 @@
-# Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
+## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
 Author : [이름](@userid)
 
 ##### Venue
