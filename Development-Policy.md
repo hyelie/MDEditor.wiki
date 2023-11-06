@@ -5,7 +5,7 @@
 - Issue Rules
 - **Below are just template**
 
-# Kanban
+## Kanban
 [Issue Board](https://csed332.postech.ac.kr/md_editor/md_editor/-/boards)
 
 It is a system that divides columns according to progress status and tasks and writes down issues in each column to understand the current status of work at a glance.
@@ -24,7 +24,7 @@ This is to manage in real time who is doing what and what needs to be done in th
 
 
 
-# Git Rules
+## Git Rules
 ### Branch creation rules
 - The reason we use branch instead of just pushing to main is to use **Pull Request**.
 - Branch names format is `hyelie/feature`. For example, `hyelie/extendSomething`.
