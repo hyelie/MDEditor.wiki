@@ -24,6 +24,8 @@ This is to manage in real time who is doing what and what needs to be done in th
 
 
 
+<br>
+
 ## Git Rules
 ### Branch creation rules
 - The reason we use branch instead of just pushing to main is to use **Pull Request**.
