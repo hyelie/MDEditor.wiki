@@ -1,10 +1,10 @@
 ## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
 Author : [이름](@userid)
 
-##### Venue
+#### Venue
 장소에 관해 작성
 
-##### Members in Present
+#### Members in Present
 | Name         | Attendance        | Role |
 | ------------ | ----------------- | ---- |
 | Hyeil Jeong  | O or X            |      |
