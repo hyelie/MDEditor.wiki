@@ -1,99 +1,87 @@
-https://docs.google.com/document/d/1JtC-wOShmu-HQpACx-JACl9weNG2HemQa6lWi-AD5uQ/edit?usp=sharing
+# Team ``MDEditor``
 
-Team ``MDEditor``
-=======================
+## Members
+[Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728), [Minsu Sun](@poodding397), [Hyeonsik Ham](@hhs0515), [Hawoo Jung](@howru0321), [Yonghwan Kim](@kyh102824)
 
-Members
--------
-
-[](@kmbae), [Byoungho Son](@byhoson), [Jaejun Hwang](@hjj0525), [Jaejun Hwang](@hjj0525), [Jaejun Hwang](@hjj0525), [Jaejun Hwang](@hjj0525)
-
-Experiences
------------
-
-[Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728), [Minsu Sun](@minsusun), [Hyeonsik Ham] (@hhs0515), [Hawoo Jung], [Yonghwan Kim] (@kyh102824)
-
-- Hyeil Jeong
-  - Language : Java, IntelliJ IDEA, C/C++
+### Experiences
+- [Hyeli Jeong](@hyelie)
+  - Language : Java, C/C++
   - Framework : Node.js, Spring Boot
-  - IDE : Intellij IDEA, Visual Studio Code
-  - Tools : GCP, MySQL, Docker, Kubernetes, Jenkins
-- Donghun Shin
-  - Language : C/C++, Python, JAVA
+  - Tools : GCP, MySQL, Docker, Kubernetes, Jenkins, Figma
+- [Donghun Shin](@sdh728)
+  - Language : C/C++, Python, Java
   - Framework : React, Nest.js
   - DevOps: AWS
-- Minsu Sun
+- [Minsu Sun](@poodding397)
   - Language : C/C++, Java, Python 3
   - Framework : Flask, FastAPI, BeautifulSoup4, Selenium3
-- Hawoo Jung
-  - Language : C, C++, Java
-- Hyeonsik Ham
+- [Hyeonsik Ham](@hhs0515)
   - Language : C, C++, Python, Java
-- Yonghwan Kim
+- [Hawoo Jung](@howru0321)
+  - Language : C, C++, Java
+- [Yonghwan Kim](@kyh102824)
   - Language : C, C++, Java, Python
-  - Intellij, VSCode
-  - Flask
+  - IDE : Intellij, VSCode
+  - Framework : Flask
 
 
-
-Project Description
--------------------
-
-_**Give a couple of sentences describing this project and what it does.**_ 
-_**Describe why you are doing this project and why the project is interesting.**_
-(_**You should remove this comment from your webpage.**_)
-TODO
-
-
-Weekly Meetings
----------------
-
-Every Monday, 9pm - 10pm
-
-Roles
-==================
+### Roles
 
 | Responsibilities         | Period 1 | Period 2 |
-| ------------------------ | ----------|-|
-| Team/development leader  | 정혜일 | 함현식 |
-| Planning leader          | 신동훈 | 정혜일 |
-| Quality assurance leader | 김용환 | 정하우 |
-| Presenters               | 선민수 | 신동훈 |
+| ------------------------ | ---------- | - |
+| Team/development leader  | [Hyeli Jeong](@hyelie) | [Hyeonsik Ham](@hhs0515) |
+| Planning leader          | [Donghun Shin](@sdh728) | [Hyeli Jeong](@hyelie) |
+| Quality assurance leader | [Yonghwan Kim](@kyh102824) | [Hawoo Jung](@howru0321) |
+| Presenters               | [Minsu Sun](@poodding397) | [Donghun Shin](@sdh728) |
+- Period 1: 11/4 ~ Iteration 2 Meeting
+- Period 2: Iteration 2 Meeting ~ 12/19
+
+### Weekly Meetings
+Every Monday, 21:00 ~ 22:00
+
+
+<br>
+
+# Project Description
+This project is a **Markdown Live Editor plugin** in IntelliJ IDEA.
+
+Most developers are familiar with the Markdown language and use it to specify programs. In particular, in the case of GitHub and GitLab, Markdown is an essential language as they also provide a preview of the README.md file.
+
+However, user needs to open a new preview tab and see how Markdown document is actually rendered. Although the preview tab is synchronized with the Markdown file, the content cannot be modified in the preview tab. So when writing a Markdown document, it is generally written in split tabs, with the Markdown tab on the left and the preview tab on the right.
+
+We propose this project to improve this. With our project, user can view and edit their Markdown documents at the same time. Because the Markdown is rendered at the same time as user modifies, they can see immediate changes and improve productivity. Additionally, this plugin may also be useful for those new to Markdown syntax.
+
+### How to Use
+#TODO : Write after project has become concrete.
 
 
 
-Progress Report
----------------
+<br>
 
-_**Remarks**_ (_**You should remove this comment from your webpage.**_)
+# Documentations
 
-  - _**Actual: actual story points you have spent of the user stories in this iteration: initially, blank.**_
-  - _**Estimated: estimated story points of the user stories in the current or future iterations.**_
-  - _**You should revise the user stories and estimates for the next iterations for each iteration.**_
-  - _**If needed, user stories should be divided into several smaller stories to fit in one iteration, when doing revision.**_
-  - _**Considering your new estimates, you should divide the user stories among iterations (which user story is going to be done in which iteration).**_
-  
-  
+- [Development Policy](./Development-Policy)
+- [Troubleshootings](./Troubleshootings)
+- [User Story](./User-Story)
+- [User Scenario](./User-Scenario)
+- [Contract](./Team-Contract)
+
+## Progress Report
+
+#### [Iteration 1](./Iteration-1-Progress-Report)
+#### [Iteration 2](./Iteration-2-Progress-Report)
+#### [Iteration 3](./Iteration-3-Progress-Report)
+
+## Minutes of Meetings
+
+##### [Minutes of Meetings Template](Minutes-of-Meetings-Template)
 
 ### Iteration 1
-
-|   Title          |  Actual  | Estimated |  Priority  | Description |
-| ---------------- | -------- | --------- | ---------- | ----------- |
-| Set Timeout      | 5 units  |  3 units  |      1     | Allow User to specify thresholds for test duration |
-| On-the-fly Test  |          |  1 units  |      3     | Collect test information on the fly                |
-| Show New Results |          |  8 units  |      2     | Display newly failing/passing tests                |
+1. [Minutes of meeting held on 11-03-2023](./Minutes-of-meeting-held-on-11-003-2023)
+2. [Minutes of meeting held on 11-06-2023](./Minutes-of-meeting-held-on-11-06-2023)
 
 
+### Iteration 2
 
-Minutes of Meetings
--------------------
 
-#### Minutes of Meeting held on (PUT DATE HERE)
-- Venue: 
-- Members Present (with roles): person1 (Moderator), person2 (Author), person3 (Reviewer), person4 (Scribe)
-- Agenda:
-  ...
-- Meeting notes:
-  ...
-- Deliverables by next meeting:
-  ...
+### Iteration 3
