@@ -1,6 +1,6 @@
-### [Home](./home)
+#### [Home](./home)
 
-### Documentations
+##### Documentations
 - [Development Policy](./Development-Policy)
 - [Troubleshootings](./Troubleshootings)
 - [User Story](./User-Story)
