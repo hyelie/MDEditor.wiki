@@ -8,7 +8,7 @@
 - [Contract](./Team-Contract)
 
 ##### Progress Report
-###### Progress Report Template(./Progress-Report-Template)
+###### [Progress Report Template](./Progress-Report-Template)
 - [Iteration 1](./Iteration-1-Progress-Report)
 - [Iteration 2](./Iteration-2-Progress-Report)
 - [Iteration 3](./Iteration-3-Progress-Report)
