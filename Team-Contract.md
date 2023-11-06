@@ -1,5 +1,4 @@
-Team Contract for ``MD_Editor``
-====================================
+## Team Contract for ``MD_Editor``
 
 - We agree that we will participate actively in this class project.
 - We agree that all members of our team will be present during the demo for each milestone.
