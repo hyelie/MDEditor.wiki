@@ -42,12 +42,25 @@ Project Description
 _**Give a couple of sentences describing this project and what it does.**_ 
 _**Describe why you are doing this project and why the project is interesting.**_
 (_**You should remove this comment from your webpage.**_)
+TODO
 
 
 Weekly Meetings
 ---------------
 
-Every Monday, 5pm - 6pm
+Every Monday, 9pm - 10pm
+
+Roles
+==================
+
+| Responsibilities         | Period 1 | Period 2 |
+| ------------------------ | ----------|-|
+| Team/development leader  | 정혜일 | 함현식 |
+| Planning leader          | 신동훈 | 정혜일 |
+| Quality assurance leader | 김용환 | 정하우 |
+| Presenters               | 선민수 | 신동훈 |
+
+
 
 Progress Report
 ---------------
