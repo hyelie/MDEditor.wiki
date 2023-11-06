@@ -1,6 +1,8 @@
 # TODO
 - Branching Rules
 - Merge Rules
+- Milestone Rules
+- Issue Rules
 - **Below are just template**
 
 # Kanban
