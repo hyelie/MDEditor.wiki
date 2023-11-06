@@ -1,18 +1,18 @@
-## [Home](./home)
+### [Home](./home)
 
-## Documentations
+### Documentations
 - [Development Policy](./Development-Policy)
 - [Troubleshootings](./Troubleshootings)
 - [User Story](./User-Story)
 - [User Scenario](./User-Scenario)
 - [Contract](./Team-Contract)
 
-## Progress Report
+### Progress Report
 - [Iteration 1](./Iteration-1-Progress-Report)
 - [Iteration 2](./Iteration-2-Progress-Report)
 - [Iteration 3](./Iteration-3-Progress-Report)
 
-## Minutes of Meetings
+### Minutes of Meetings
 <details><summary>Iteration 1</summary>
 
 1. [Minutes of meeting held on 11-03-2023](./Minutes-of-meeting-held-on-11-03-2023)
@@ -27,7 +27,4 @@
 
 </details>
 
-### Iteration 2
-### Iteration 3
-
-## [All Wiki Pages](./pages)
+### [All Wiki Pages](./pages)
