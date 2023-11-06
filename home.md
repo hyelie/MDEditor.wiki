@@ -68,13 +68,15 @@ We propose this project to improve this. With our project, user can view and edi
 
 ## Progress Report
 
+##### [Progress Report Template](./Progress-Report-Template)
+
 #### [Iteration 1](./Iteration-1-Progress-Report)
 #### [Iteration 2](./Iteration-2-Progress-Report)
 #### [Iteration 3](./Iteration-3-Progress-Report)
 
 ## Minutes of Meetings
 
-##### [Minutes of Meetings Template](Minutes-of-Meetings-Template)
+##### [Minutes of Meetings Template](./Minutes-of-Meetings-Template)
 
 ### Iteration 1
 1. [Minutes of meeting held on 11-03-2023](./Minutes-of-meeting-held-on-11-03-2023)
