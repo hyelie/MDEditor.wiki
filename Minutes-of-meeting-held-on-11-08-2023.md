@@ -50,14 +50,13 @@ Venue : Microsoft teams
             - File Synchronization
                 - 2 people(Hawoo Jung, Hyeil Jeong)
              
-        - team2
+        - team2 (**MUST** Unify html tag)
             - html ⇒ markdown
                 - 1 person(Hyeonsik Ham)
             - markdown ⇒ html
                 - 1 person(Minsu Sun)
             - editor
                 - 1 person(Donghun Shin)
-                - Unify html tag
     
 - Dev Rules
 
