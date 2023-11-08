@@ -59,7 +59,7 @@ branch는 크게 4가지를 사용합니다.
 - main : 항상 production 상태를 유지해야 하는 브랜치입니다.
 - develop : main에서 분기되는 브랜치이며, feature들을 수합하는 브랜치입니다.
 - hotfix : feature들을 수합했는데 문제가 발생할 경우 사용하는 브랜치입니다. `fix/feature1`의 형식으로 수정하는 기능을 포함해 이름을 작성합니다.
-- feature : 각 기능들을 작성할 브랜치입니다. `IssueTab`, `Convert/HTML2MD` 등 브랜치 이름만 보고 알 수 있게 직관적인 이름으로 작성하면 됩니다.
+- feature : 각 기능들을 작성할 브랜치입니다. `hyelie/IssueTab`, `hyelie/HTML2MD` 등 작성자와 브랜치 기능을 작성하면 됩니다. 브랜치 이름은 직관적인 이름으로 작성하면 됩니다.
 </details>
 
 
