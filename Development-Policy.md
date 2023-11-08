@@ -69,7 +69,15 @@ branch는 크게 4가지를 사용합니다.
 - Write concisely and understandably.
 - All commit header and content should be written in English.
 - When using a new header, please add it below.
-- The ticket number is placed before the header. For example, it is like `#4 fix: Fixed some issues`.`
+- The ticket number is placed before the header. For example, it is like `#4 fix: Fixed some issues`.
+- Use commit template below
+```
+# commit template set
+git config --local commit.template .gitmessage
+
+# write commit using commit template
+git commit
+```
 
 #### Commit Headers
 | header | Meaning | Example |
@@ -93,6 +101,7 @@ Reference: https://www.conventionalcommits.org/en/v1.0.0/
 - 모든 커밋 내용은 영어로 작성합니다.
 - 새로운 헤더를 사용하고자 하는 경우, 표에 추가하시면 됩니다.
 - 티켓 번호는 헤더 앞에 붙입니다. 예시를 들자면 `#4 fix: Fixed some issues`와 같습니다.
+- 아래에 있는 커밋 템플릿을 사용합니다.
 
 
 | 헤더  | 의미  | 메시지 예시 |
