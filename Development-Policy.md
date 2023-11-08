@@ -48,7 +48,7 @@ There are four main types of branches used.
 - main: A branch that must always be in production state.
 - develop: A branch branching from main and a branch that collects features.
 - hotfix: This is the branch to use if a problem occurs after collecting features. Write a name including the feature you are fixing in the format `fix/feature1`.
-- feature: This is the branch where each feature will be written. Just write an author and intuitive name such as `hyelie/IssueTab`, `hyelie/HTML2MD`, etc.
+- feature: This is the branch where each feature will be written. Just write an intuitive name such as `IssueTab`, `HTML2MD`, etc.
 
 
 <details>
@@ -59,7 +59,7 @@ branch는 크게 4가지를 사용합니다.
 - main : 항상 production 상태를 유지해야 하는 브랜치입니다.
 - develop : main에서 분기되는 브랜치이며, feature들을 수합하는 브랜치입니다.
 - hotfix : feature들을 수합했는데 문제가 발생할 경우 사용하는 브랜치입니다. `fix/feature1`의 형식으로 수정하는 기능을 포함해 이름을 작성합니다.
-- feature : 각 기능들을 작성할 브랜치입니다. `hyelie/IssueTab`, `hyelie/HTML2MD` 등 작성자와 브랜치 기능을 작성하면 됩니다. 브랜치 이름은 직관적인 이름으로 작성하면 됩니다.
+- feature : 각 기능들을 작성할 브랜치입니다. `IssueTab`, `HTML2MD` 등 브랜치 기능을 작성하면 됩니다. 브랜치 이름은 직관적인 이름으로 작성하면 됩니다.
 </details>
 
 
