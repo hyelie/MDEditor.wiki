@@ -23,11 +23,9 @@ Venue : Microsoft teams
 ## Meeting Notes
 
 - It's Okay that fix the Project?
-
     - YES
 
 - How to implement?
-
     - there are many APIs that convert between Markdown and html
     - float new tab in Intellij and make html render on it.
     - Stop rendering on focus, rerender when focus off.
