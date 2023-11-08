@@ -48,7 +48,7 @@ There are four main types of branches used.
 - main: A branch that must always be in production state.
 - develop: A branch branching from main and a branch that collects features.
 - hotfix: This is the branch to use if a problem occurs after collecting features. Write a name including the feature you are fixing in the format `fix/feature1`.
-- feature: This is the branch where each feature will be written. Just write an intuitive name such as `IssueTab`, `Convert/HTML2MD`, etc. so that you can understand it just by looking at the branch name.
+- feature: This is the branch where each feature will be written. Just write an author and intuitive name such as `hyelie/IssueTab`, `hyelie/HTML2MD`, etc.
 
 
 <details>
