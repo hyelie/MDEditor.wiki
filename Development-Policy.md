@@ -120,14 +120,14 @@ When committing, use stash and rebase basically. You need to commit frequently t
 Below is how to resolve commit conflicts. Please follow the steps below before every push until you get used to it. The reason why we use git rebase instead of git merge is because it makes my git log cleaner.
 ```
 git add .
-git stash                 # Save all changes you made to stash
-git fetch origin develop  # Fetch new changes so far from develop branch
-git rebase -i origin      # Get commits made by people on remote
-git stash pop             # Retrieve saved information from stash.
-git add [file name or .]  # Add files resolved after interactive conflict resolution.
-git rebase --continue     # After add, continue and repeat until the rebase is finished. (If you do it all at once, you only need to add and rebase --continue once.)
-git commit                # Make your commit
-git push                  # Push to your remote branch (later create a pull request)
+git stash                         # Save all changes you made to stash
+git fetch origin develop          # Fetch new changes so far from develop branch
+git rebase -i origin/develop      # Get commits made by people on remote
+git stash pop                     # Retrieve saved information from stash.
+git add [file name or .]          # Add files resolved after interactive conflict resolution.
+git rebase --continue             # After add, continue and repeat until the rebase is finished. (If you do it all at once, you only need to add and rebase --continue once.)
+git commit                        # Make your commit
+git push                          # Push to your remote branch (later create a pull request)
 ```
 - In this way, all changes made by other people are reflected and your own commit is overwritten. After that, you can resolve rebasing conflicts by going into each file.
 - Now go to your own branch on the GitLab homepage and create a Pull Request.
