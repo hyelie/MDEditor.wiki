@@ -81,6 +81,7 @@ We propose this project to improve this. With our project, user can view and edi
 ### Iteration 1
 1. [Minutes of meeting held on 11-03-2023](./Minutes-of-meeting-held-on-11-03-2023)
 2. [Minutes of meeting held on 11-06-2023](./Minutes-of-meeting-held-on-11-06-2023)
+3. [Minutes of meeting held on 11-08-2023](./Minutes-of-meeting-held-on-11-08-2023)
 
 
 ### Iteration 2
