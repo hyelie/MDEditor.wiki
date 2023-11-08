@@ -140,7 +140,7 @@ git push                          # Push to your remote branch (later create a p
 ```
 - In this way, all changes made by other people are reflected and your own commit is overwritten. After that, you can resolve rebasing conflicts by going into each file.
 - Now go to your own branch on the GitLab homepage and create a Pull Request.
-- **All merge or pull request muse be done after all test cases are passed!**
+- **All merge or pull request must be done after all test cases are passed!**
 
 <details>
 <summary>In Korean</summary>
@@ -153,5 +153,5 @@ git push                          # Push to your remote branch (later create a p
 
 - 이렇게 하면 다른 사람이 변경한 내용이 모두 반영된 상태로 자신이 커밋한 내용은 덮어쓰게 됩니다. 그런 다음 각 파일로 이동하여 rebasing conflict를 해결할 수 있습니다.
 - 이제 GitLab 홈페이지에서 자신의 브랜치로 이동하여 Pull Request를 생성하세요.
-- **모든 병합 또는 풀 요청은 모든 테스트 케이스를 통과한 후에 수행되어야 합니다!
+- **모든 병합 또는 풀 요청은 모든 테스트 케이스를 통과한 후에 수행되어야 합니다!**
 </details>
