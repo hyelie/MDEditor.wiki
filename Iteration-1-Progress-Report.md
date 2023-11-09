@@ -20,7 +20,7 @@ _**Remarks**_ (_**You should remove this comment from your webpage.**_)
     - Editor Tab: Show the web view(HTML) of markdown file. We can edit where and when we click the contents of the view.
 
 ##### Development Policy
-_(more details at [Development Policy](~/Development-Policy))_
+_(more details at [Development Policy](./Development-Policy))_
 
 ###### Commit Policy
 - Use appropriate commit headers in front of commit messages
@@ -65,7 +65,7 @@ _(more details at [Development Policy](~/Development-Policy))_
 
 
 ##### User Stroy
-_(more details at [User Story](~/User-Story))_
+_(more details at [User Story](./User-Story))_
 - Expcted Speed: `1 unit/day`
 
 
