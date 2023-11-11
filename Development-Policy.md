@@ -76,7 +76,7 @@ branch는 크게 4가지를 사용합니다.
 git config --local commit.template .gitmessage
 
 # use comment char ';' to write issue number in commit template
-git config --global core.commentChar ';'
+git config --local core.commentChar ';'
 
 # write commit using commit template
 git commit
