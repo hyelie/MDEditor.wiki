@@ -15,7 +15,7 @@ Author : [이름](@userid)
 | Yonghwan Kim |                   |      |
 
 ## Agenda
-1. 진행사항
+1. 각자 진행사항
 1. 2개의 editor (1개는 raw editor, 1개는 wysiwyg editor)를 만들지 / 아니면 하나의 edtior 내부에서 2개의 탭을 만들지
    - 전자의 경우는 그냥 에디터 하나만 띄우면 됨. 다른 에디터는 기존 default editor에서 사용하기 때문에 저장을 해야 반영됨.
    - 후자의 경우는 swing component를 사용해야 함.
