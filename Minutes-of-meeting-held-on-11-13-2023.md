@@ -23,6 +23,7 @@ Author : [이름](@userid)
    - jTextPane을 사용해 생 html + css를 로딩할 수 있음.
 1. 발표 때 어떤 내용 발표할지
 1. 데모 때 어떤 내용 말할지
+2. user story 어떤 양식으로 작성할지, 위키의 어디어디에 작성할지 (일단은 작년 예시처럼 각 iteration 아래에 표로 붙이고, 링크를 걸긴 했음.)
 
 ## Meeting Notes
 회의 내용에 관해 작성
