@@ -8,20 +8,20 @@
 - [Contract](./Team-Contract)
 
 ##### Progress Report
-###### [Progress Report Template](./Progress-Report-Template)
-- [Iteration 1](./Iteration-1-Progress-Report)
-- [Iteration 2](./Iteration-2-Progress-Report)
-- [Iteration 3](./Iteration-3-Progress-Report)
+###### [Progress Report Template](Progress Report/Progress-Report-Template)
+- [Iteration 1](Progress Report/Iteration-1-Progress-Report)
+- [Iteration 2](Progress Report/Iteration-2-Progress-Report)
+- [Iteration 3](Progress Report/Iteration-3-Progress-Report)
 
 ##### Minutes of Meetings
-###### [Minutes of Meetings Template](./Minutes-of-Meetings-Template)
+###### [Minutes of Meetings Template](Minutes-of-Meeting//Minutes-of-Meetings-Template)
 
 <details><summary>Iteration 1</summary>
 
-1. [Minutes of meeting held on 11-03-2023](./Minutes-of-meeting-held-on-11-03-2023)
-2. [Minutes of meeting held on 11-06-2023](./Minutes-of-meeting-held-on-11-06-2023)
-3. [Minutes of meeting held on 11-08-2023](./Minutes-of-meeting-held-on-11-08-2023)
-4. [Minutes of meeting held on 11-13-2023](./Minutes-of-meeting-held-on-11-13-2023)
+1. [Minutes of meeting held on 11-03-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-03-2023)
+2. [Minutes of meeting held on 11-06-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-06-2023)
+3. [Minutes of meeting held on 11-08-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-08-2023)
+4. [Minutes of meeting held on 11-13-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-13-2023)
 </details>
 
 <details><summary>Iteration 2</summary>
