@@ -1,4 +1,4 @@
 ## User Story
-커스텀 에디터가 열렸을 때, 기존 마크다운 파일에 있는 내용이 에디터에 출력된다.
+When a custom editor is opened, the contents of the existing Markdown file are displayed in the editor.
 
-![Group_3415](uploads/482a8f50b03242aee5a42436e4af5d2a/Group_3415.png)
+![Group_3418](uploads/6a456d3c813e597a501dc930d6bf542c/Group_3418.png)
