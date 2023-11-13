@@ -1,4 +1,4 @@
-## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
+## Minutes of Meetings on [11-13-2023 19:30 ~ 21:00]
 Author : [Donghun Shin](@sdh728)
 
 #### Venue
