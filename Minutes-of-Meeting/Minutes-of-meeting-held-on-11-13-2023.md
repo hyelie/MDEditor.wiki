@@ -7,12 +7,12 @@ Author : [이름](@userid)
 #### Members in Present
 | Name         | Attendance        | Role |
 | ------------ | ----------------- | ---- |
-| Hyeil Jeong  | O or X            |      |
-| Donghun Shin |                   |      |
-| Minsu Sun    |                   |      |
-| Hawoo Jung   |                   |      |
-| Hyeonsik Ham |                   |      |
-| Yonghwan Kim |                   |      |
+| Hyeil Jeong  | O            |      |
+| Donghun Shin |  O                 |      |
+| Minsu Sun    |     late (2 minutes)         |      |
+| Hawoo Jung   |   late (1 minute)                |      |
+| Hyeonsik Ham |  O                 |      |
+| Yonghwan Kim |    late (3 minutes)        |      |
 
 ## Agenda
 1. 각자 진행사항
