@@ -1,4 +1,4 @@
 ## User Story
-좌측의 마크다운 파일을 열면 커스텀 에디터가 열린다.
+When user opens the Markdown file on the left, the custom editor opens.
 
-![Group_3414](uploads/c88aa3fa4e2ddc8a7a3bee7fdd837ab8/Group_3414.png)
+![Group_3417__1_](uploads/4d0e7c5f4a220e79dd0626755ef5abac/Group_3417__1_.png)
