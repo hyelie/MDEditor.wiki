@@ -24,7 +24,7 @@
 Can expand more for some special tags.
 
 ## Additional Agreement
-- Whole Markdown HTML should be passed to an argument with <div> tag.
+- Whole Markdown HTML should be passed to an argument with 'div' tag.
 
 ## Undecided issues
 - How to convert Tables?
