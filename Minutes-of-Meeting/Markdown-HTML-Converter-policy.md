@@ -8,10 +8,7 @@
 | Hyeonsik Ham | O                  |
 
 
-## Agenda
-Markdown syntax
-
-## Meeting Notes
+## Markdown syntax
 | Tag | Description |
 | ------ | ------ |
 | h1~h6  | Header |
@@ -19,9 +16,9 @@ Markdown syntax
 | ul      | Unordered List       |
 | ol     | Ordered List       |
 | a     |  Hyperlink      |
-| *text*      | Italic       |
-| **text**      | Bold       |
-| ***text***      | Italic + Bold       |
+| *text*  (*)    | Italic       |
+| **text** (**)     | Bold       |
+| ***text***  (***)    | Italic + Bold       |
 | --text--      | Strike through       |
 
 Can expand more for some special tags.
@@ -31,4 +28,4 @@ Can expand more for some special tags.
 
 ## Undecided issues
 - How to convert Tables?
-- *Is Editor based on Markdown or HTML?*
+- **Is Editor based on Markdown or HTML?**
