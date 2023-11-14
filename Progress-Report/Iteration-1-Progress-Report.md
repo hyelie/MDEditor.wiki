@@ -12,8 +12,8 @@
 - Topic: Development of "_**WYSIWYG**_ Markdown Editor"
 - Details: 
   - Rendering:
-   - File synchronization on converting tabs for raw file and editor view
-   - Markdown <-> 5HTML Converter to Render and Update the file contents
+      - File synchronization on converting tabs for raw file and editor view
+      - Markdown <-> 5HTML Converter to Render and Update the file contents
   - Editor: Provide two tabs for edit
     - Raw File Tab: Show the raw contents of markdown file -> original view of markdown file in provided by Intellij
     - Editor Tab: Show the web view(HTML) of markdown file. We can edit where and when we click the contents of the view.
