@@ -18,10 +18,11 @@
 
 <details><summary>Iteration 1</summary>
 
-1. [Minutes of meeting held on 11-03-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-03-2023)
-2. [Minutes of meeting held on 11-06-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-06-2023)
-3. [Minutes of meeting held on 11-08-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-08-2023)
-4. [Minutes of meeting held on 11-13-2023](Minutes-of-Meeting//Minutes-of-meeting-held-on-11-13-2023)
+1. [Minutes of meeting held on 11-03-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-03-2023)
+2. [Minutes of meeting held on 11-06-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-06-2023)
+3. [Minutes of meeting held on 11-08-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-08-2023)
+4. [Minutes of meeting held on 11-13-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-13-2023)
+5. [Minutes of meeting held on 11-14-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-14-2023)
 </details>
 
 <details><summary>Iteration 2</summary>
