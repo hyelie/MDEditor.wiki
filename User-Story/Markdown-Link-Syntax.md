@@ -1,0 +1,1 @@
+Change Markdown Link Syntax - \[Name\](Link) to Rendered Link text
