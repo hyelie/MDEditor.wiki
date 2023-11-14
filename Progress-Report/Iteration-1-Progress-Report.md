@@ -9,10 +9,11 @@
 4. Implement our features (**TODO**)
 
 ##### Confirm Out Project Topic & Details
-- Topic: Development of "_**REALTIME**_ Rendered Markdown Editor"
+- Topic: Development of "_**WYSIWYG**_ Markdown Editor"
 - Details: 
-  - Real Time: Use file synchronization on converting tabs for raw file and editor view
-  - Rendering: Use Markdown <-> 5HTML Converter to Render and Update the file contents
+  - Rendering:
+   - File synchronization on converting tabs for raw file and editor view
+   - Markdown <-> 5HTML Converter to Render and Update the file contents
   - Editor: Provide two tabs for edit
     - Raw File Tab: Show the raw contents of markdown file -> original view of markdown file in provided by Intellij
     - Editor Tab: Show the web view(HTML) of markdown file. We can edit where and when we click the contents of the view.
