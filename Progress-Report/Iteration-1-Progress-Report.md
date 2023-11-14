@@ -1,14 +1,6 @@
-_**Remarks**_ (_**You should remove this comment from your webpage.**_)
-
-  - _**Actual: actual story points you have spent of the user stories in this iteration: initially, blank.**_
-  - _**Estimated: estimated story points of the user stories in the current or future iterations.**_
-  - _**You should revise the user stories and estimates for the next iterations for each iteration.**_
-  - _**If needed, user stories should be divided into several smaller stories to fit in one iteration, when doing revision.**_
-  - _**Considering your new estimates, you should divide the user stories among iterations (which user story is going to be done in which iteration).**_
-
-
 ### Iteration 1
 - Due Date: ~ 2023.11.14
+- Meeting: 2023.11.14 10:00 PM
 
 ##### Confirm Out Project Topic & Details
 - Topic: Development of "_**REALTIME**_ Rendered Markdown Editor"
@@ -48,14 +40,14 @@ _(more details at [Development Policy](./Development-Policy))_
 - Editor: Editor used to modify contents
 
 ###### Assignments
-- **Team 1**
+- **Group 1**
   Members: [Yonghwan Kim](@kyh102824), [Hawoo Jung](@howru0321), [Hyeli Jeong](@hyelie)
   | Feature Name         | # of Assigned Developer(s) | Developers                                       |
   | -------------------- | -------------------------- | ------------------------------------------------ |
   | GUI                  | 1                          | [Yonghwan Kim](@kyh102824)                       |
   | File Synchronization | 2                          | [Hawoo Jung](@howru0321), [Hyeli Jeong](@hyelie) |
 
-- **Team 2**
+- **Group 2**
   Members : [Minsu Sun](@poodding397), [Donghun Shin](@sdh728), [Hyeonsik Ham](@hhs0515)
   | Feature Name         | # of Assigned Developer(s) | Developers                |
   | -------------------- | -------------------------- | ------------------------- |
@@ -68,16 +60,16 @@ _(more details at [Development Policy](./Development-Policy))_
 _(more details at [User Story](/User-Story))_
 - Expcted Speed: `1 unit/hour`
 
-
-|   Title          |  Actual  | Estimated |  Priority  | Description |
-| ---------------- | -------- | --------- | ---------- | ----------- |
-| Set Timeout      | 5 units  |  3 units  |      1     | Allow User to specify thresholds for test duration |
-| On-the-fly Test  |          |  1 units  |      3     | Collect test information on the fly                |
-| Show New Results |          |  8 units  |      2     | Display newly failing/passing tests                |
-
-Initialize the plugin
-MD -> HTML Converter
-HTML -> MD Converter
-
+| Issue Number | Title                                                                                    | Actual  | Estimated | Priority | Author                                               |
+| ------------ | ---------------------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------------------------------------- |
+| #6           | [Open markdown custom editor](/User-Story/Open markdown custom editor)                   | 3 units | 4 units   | 1        | [Hyeli Jeong](@hyelie)                               |
+| #6           | [Put content into custom editor](/User-Story/Put content into custom editor)             | 2 units | 2 units   | 1        | [Hyeli Jeong](@hyelie)                               |
+| #6           | [Apply CSS into custom editor](/User-Story/Apply CSS into custom editor)                 | 1 units | 2 units   | 1        | [Hyeli Jeong](@hyelie)                               |
+| #5           | [Listen event when editor tab changed](/User-Story/Listen event when editor tab changed) | 3 units | 2 units   | 1        | [Hawoo Jung](@howru0321)                             |
+| #5           | [Add listening when modifying files](/User-Story/Add listening when modifying files)     | 6 units | 4 units   | 1        | [Hawoo Jung](@howru0321)                             |
+| #2           | [Convert HTML to Markdown](/User-Story/Convert HTML to Markdown)                         |         | 4 units   | 1        | [Hyeonsik Ham](@hhs0515)                             |
+| #2           | [Apply HTML to Markdown onFocus event](/User-Story/Apply HTML to Markdown onFocus event) |         | 5 units   | 1        | [Hyeonsik Ham](@hhs0515)<br/>[Donghun Shin](@sdh728) |
+| #3           | [Convert Markdown to HTML](/User-Story/Convert Markdown to HTML)                         |         | 4 units   | 1        | [Minsu Sun](@poodding397)                            |
 
 ##### Feedback
+_(left for feedback after iteration #1 meeting)_
