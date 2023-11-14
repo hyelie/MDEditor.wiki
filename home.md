@@ -78,7 +78,8 @@ We propose this project to improve this. With our project, user can view and edi
 | #6           | [Open markdown custom editor](User-Story/Open markdown custom editor)       | 3 units | 4 units   | 1        | [Hyeli Jeong](@hyelie) |
 | #6           | [Put content into custom editor](User-Story/Put content into custom editor) | 2 units | 2 units   | 1        | [Hyeli Jeong](@hyelie) |
 | #6           | [Apply CSS into custom editor](User-Story/Apply CSS into custom editor)     | 1 units | 2 units   | 1        | [Hyeli Jeong](@hyelie) |
-| #5           | [Listen event when editor tab changed](User-Story/Listen event when editor tab changed)     | 1 units | 2 units   | 1        | [Hawoo Jung](@howru0321) |
+| #5           | [Listen event when editor tab changed](User-Story/Listen event when editor tab changed)     | 6 units | 3 units   | 1        | [Hawoo Jung](@howru0321) |
+| #5           | [Add listening when modifying files](User-Story/Add listening when modifying files)     | 8 units | 4 units   | 1        | [Hawoo Jung](@howru0321) |
 
 #### [Iteration 2](Progress Report/Iteration-2-Progress-Report)
 #### [Iteration 3](Progress Report/Iteration-3-Progress-Report)
