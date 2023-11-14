@@ -65,7 +65,7 @@ _(more details at [Development Policy](./Development-Policy))_
 
 
 ##### User Stroy
-_(more details at [User Story](./User-Story))_
+_(more details at [User Story](/User-Story))_
 - Expcted Speed: `1 unit/hour`
 
 
