@@ -1,1 +1,1 @@
-Changes Markdown Bold Syntax \*\*Bold\*\* **Bold**
+Changes Markdown Bold Syntax \*\*Bold\*\* to **Bold**
