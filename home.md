@@ -33,6 +33,9 @@
 | Planning leader          | [Donghun Shin](@sdh728) | [Hyeli Jeong](@hyelie) |
 | Quality assurance leader | [Yonghwan Kim](@kyh102824) | [Hawoo Jung](@howru0321) |
 | Presenters               | [Minsu Sun](@poodding397) | [Donghun Shin](@sdh728) |
+| Developer                | [Hyeonsik Ham](@hhs0515)<br/>[Hawoo Jung](@howru0321) | [Yonghwan Kim](@kyh102824)<br/>[Minsu Sun](@poodding397) |
+
+
 - Period 1: 11/4 ~ Iteration 2 Meeting
 - Period 2: Iteration 2 Meeting ~ 12/19
 
