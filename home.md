@@ -49,7 +49,9 @@ Most developers are familiar with the Markdown language and use it to specify pr
 
 However, user needs to open a new preview tab and see how Markdown document is actually rendered. Although the preview tab is synchronized with the Markdown file, the content cannot be modified in the preview tab. So when writing a Markdown document, it is generally written in split tabs, with the Markdown tab on the left and the preview tab on the right.
 
-We propose this project to improve this. With our project, user can view and edit their Markdown documents at the same time. Because the Markdown is rendered at the same time as user modifies, they can see immediate changes and improve productivity. Additionally, this plugin may also be useful for those new to Markdown syntax.
+There exists an Intellij live editing plugin, but it's actual capablility is far behind their demonstration. [See Problems](Miscellaneous/Problems of Original plugin) 
+
+We decided to redevelop and refine markdown live editing plugin. With our project, user can view and edit their Markdown documents at the same time easily. Because the Markdown is rendered at the same time as user modifies, they can see immediate changes and improve productivity. Additionally, this plugin may also be useful for those new to Markdown syntax.
 
 ### How to Use
 #TODO : Write after project has become concrete.
