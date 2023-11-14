@@ -9,3 +9,7 @@
 | #2           | [Apply HTML to Markdown onFocus event](/User-Story/Apply HTML to Markdown onFocus event) |         | 5 units   | 1        | [Hyeonsik Ham](@hhs0515)<br/>[Donghun Shin](@sdh728) |
 | #3           | [Convert Markdown to HTML](/User-Story/Convert Markdown to HTML)                         |         | 4 units   | 1        | [Minsu Sun](@poodding397)                            |
 | #4           | [Add Wysiwyg Editor in edit tab](/User-Story/Create Wysiwyg Editor)                         |         | 1 units   | 2        | [Donghun Shin](@sdh728)                            |
+| #4           | [Make Wysiwyg Editor Functionable](/User-Story/Make Wysiwyg Editor functional)                         |         | 1 units   | 2        | [Donghun Shin](@sdh728)                            |
+
+
+User Story/Make Wysiwyg Editor functional
