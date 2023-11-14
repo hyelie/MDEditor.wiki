@@ -1,0 +1,1 @@
+Changes Markdown Italic + Bold Syntax \*\*\*Italic + Bold\*\*\* to **_Italic + Bold_**
