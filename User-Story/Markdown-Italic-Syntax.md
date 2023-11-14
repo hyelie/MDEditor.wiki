@@ -1,1 +1,1 @@
-Changes Markdown Italic Syntax \* Italic \* to \*Italic\*
+Changes Markdown Italic Syntax \*Italic\* to _Italic_
