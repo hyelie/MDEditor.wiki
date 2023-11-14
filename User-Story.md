@@ -1,1 +1,10 @@
-TODO
+| Issue Number | Title                                                                                    | Actual  | Estimated | Priority | Author                                               |
+| ------------ | ---------------------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------------------------------------- |
+| #6           | [Open markdown custom editor](/User-Story/Open markdown custom editor)                   | 3 units | 4 units   | 1        | [Hyeli Jeong](@hyelie)                               |
+| #6           | [Put content into custom editor](/User-Story/Put content into custom editor)             | 2 units | 2 units   | 1        | [Hyeli Jeong](@hyelie)                               |
+| #6           | [Apply CSS into custom editor](/User-Story/Apply CSS into custom editor)                 | 1 units | 2 units   | 1        | [Hyeli Jeong](@hyelie)                               |
+| #5           | [Listen event when editor tab changed](/User-Story/Listen event when editor tab changed) | 3 units | 2 units   | 1        | [Hawoo Jung](@howru0321)                             |
+| #5           | [Add listening when modifying files](/User-Story/Add listening when modifying files)     | 6 units | 4 units   | 1        | [Hawoo Jung](@howru0321)                             |
+| #2           | [Convert HTML to Markdown](/User-Story/Convert HTML to Markdown)                         |         | 4 units   | 1        | [Hyeonsik Ham](@hhs0515)                             |
+| #2           | [Apply HTML to Markdown onFocus event](/User-Story/Apply HTML to Markdown onFocus event) |         | 5 units   | 1        | [Hyeonsik Ham](@hhs0515)<br/>[Donghun Shin](@sdh728) |
+| #3           | [Convert Markdown to HTML](/User-Story/Convert Markdown to HTML)                         |         | 4 units   | 1        | [Minsu Sun](@poodding397)                            |
