@@ -10,6 +10,10 @@
 | #3           | [Convert Markdown to HTML](/User-Story/Convert Markdown to HTML)                         |         | 4 units   | 1        | [Minsu Sun](@poodding397)                            |
 | #4           | [Add Wysiwyg Editor in edit tab](/User-Story/Create Wysiwyg Editor)                         |         | 1 units   | 2        | [Donghun Shin](@sdh728)                            |
 | #4           | [Make Wysiwyg Editor Functionable](/User-Story/Make Wysiwyg Editor functional)                         |         | 1 units   | 2        | [Donghun Shin](@sdh728)                            |
-
-
-User Story/Make Wysiwyg Editor functional
+|            | [Markdown Bold Syntax](/User-Story/Markdown Bold Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Head Syntax](/User-Story/Markdown Head Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Italic + Bold Syntax](/User-Story/Markdown Italic + Bold Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Italic Syntax](/User-Story/Markdown Italic Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Link Syntax](/User-Story/Markdown Link Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Ordered List Syntax](/User-Story/Markdown Ordered List Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Unordered List Syntax](/User-Story/Markdown Unordered List Syntax)                         |         | 2 units   | 2        |                             |
