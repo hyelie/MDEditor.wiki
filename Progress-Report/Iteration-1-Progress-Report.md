@@ -79,4 +79,6 @@ _(more details at [User Story](/User-Story))_
 | #3           | [Convert Markdown to HTML](/User-Story/Convert Markdown to HTML)                         |         | 4 units   | 1        | [Minsu Sun](@poodding397)                            |
 
 ##### Feedback
-_(left for feedback after iteration #1 meeting)_
+- Assign every team members at least one role per a period. (Additional roles beyond the template of professor has given are acceptable.)
+- It is better to use test-driven implementations(developments). Try to write the tests before the implementations of features.
+- It would be better to modulize the features and write user stories for the each of modules so that the combining the features will be easier.
