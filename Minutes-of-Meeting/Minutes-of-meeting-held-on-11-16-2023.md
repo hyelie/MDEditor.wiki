@@ -39,7 +39,8 @@ events
     Backspace
 
 Class structure
-    ![image](uploads/89f4c4641498203a0c972cb743416e18/image.png)
+
+![image](uploads/89f4c4641498203a0c972cb743416e18/image.png)
 
 ## Deliverables by next meeting
 Next Monday(11-13-2023) 21:00
