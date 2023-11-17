@@ -96,7 +96,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
 | ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
-| #14           | [Multi line editor](User-Story/Multi-line-text-editor)     |          |  units   |         | [Hyeli Jeong](@hyelie) |
+| #14           | [Multi line editor](User-Story/Multi-line-text-editor)     |   11 units       | 4 units   | 1 | [Hyeli Jeong](@hyelie) |
 
 
 
