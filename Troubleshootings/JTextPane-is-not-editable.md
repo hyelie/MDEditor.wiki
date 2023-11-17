@@ -1,4 +1,6 @@
-# Problem
+Related with #14.
+
+## Problem
 My code inherits FileEditor, and when I open a file in `.md` format, it will create a multi-line JTextPane to take input from the user.
 
 I have succeeded in printing multiple JTextPane. As I intended, when multiple JTextPane are displayed on the screen and if there is a margin, they are displayed glued on top.
@@ -48,14 +50,14 @@ public class Block extends JTextPane {
 
 The execution result is as shown in the picture above. They are **not editable**.
 
-# What I did
+## What I did
 
 I tried running the same code in Java to see if there was a problem with the use of the swing component, and it's output fine there. As shown in the picture below, the cursor is displayed well, and the text can be edited here.
 
 ![xA65p](uploads/0be18b5cd328164578afcee24577e3a3/xA65p.png)
 
-# Solution
-## Define scrollPane as final
+## Solution
+### Define scrollPane as final
 The solution is not perfect, but IntelliJ's FileEditor's `getComponent()` function seems to be called multiple times. Such as when a file is saved, or when the user clicks on the screen, etc.
 
 I'm not sure, but it seems that when `getComponent()` is called multiple times, the components **crashed** so the JTextPane cannot be modified.
@@ -70,7 +72,7 @@ public @NotNull JComponent getComponent() {
 ```
 In the upper code, `scrollPane` is defined as `final` and updated its content in other functions.
 
-## SwingUtilities.invokeLater()
+### SwingUtilities.invokeLater()
 
 Also, I used `SwingUtilities.invokeLater()`. It is a method for safely performing tasks related to GUI updates and event handling in the Swing framework. `SwingUtilities.invokeLater()` allows safely manipulate Swing components from another thread.
 
