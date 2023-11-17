@@ -92,6 +92,14 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 
 
 #### [Iteration 2](Progress Report/Iteration-2-Progress-Report)
+##### User Story
+
+| Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
+| ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
+| #14           | [Multi line editor](User-Story/Multi-line-text-editor)     |          |  units   |         | [Hyeli Jeong](@hyelie) |
+
+
+
 #### [Iteration 3](Progress Report/Iteration-3-Progress-Report)
 
 ## Minutes of Meetings
