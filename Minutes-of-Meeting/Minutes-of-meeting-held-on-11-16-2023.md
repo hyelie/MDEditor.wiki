@@ -22,9 +22,10 @@ Class structure
     Add new block when Enter has pushed
     manage each block
     table, list - escape when two serial Enter had pushed
-        multiple lines in a block - quote, list, table, codeblock 
-    the very first prefix is used to main prefix.
+        multiple lines in a block - quote, list, table, codeblock
+     the very first prefix is used to main prefix.
     bold, italic, underbar etc are rendered in block, not make new block.
+
 
 events
     input enter
