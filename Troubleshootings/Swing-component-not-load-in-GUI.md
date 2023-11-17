@@ -1,4 +1,6 @@
-# Problem
+Related with #14.
+
+## Problem
 When a Swing component has a parent, it **cannot have a new parent**.
 
 For example, if you create a new JPanel with the new keyword and then insert the original component into it, the component will not be visible on the screen.
@@ -24,7 +26,7 @@ public static void main(String[] args) {
 
 This is problem 1 what I suffered.
 
-# Solution
+## Solution
 
 Therefore, when reusing swing components, you **must** check if the parent exists and, if so, delete it.
 
