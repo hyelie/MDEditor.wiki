@@ -2,5 +2,5 @@
 reason, how you solved it, etc.
 
 ### GUI
-- [JTextPane-is-not-editable](/Troubleshootings/JTextPane-is-not-editable)
-- [Swing-component-not-load-in-GUI](/Troubleshootings/Swing-component-not-load-in-GUI)
+- [JTextPane is not editable](/Troubleshootings/JTextPane-is-not-editable)
+- [Swing component not load in GUI](/Troubleshootings/Swing-component-not-load-in-GUI)
