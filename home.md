@@ -97,6 +97,10 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
 | ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
 | #14           | [Multi line editor](User-Story/Multi-line-text-editor)     |   11 units       | 4 units   | 1 | [Hyeli Jeong](@hyelie) |
+| #13           | [Define Block class](User-Story/Define-Block-Class)     |   2 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #13           | [Concrete Single Line Class](User-Story/Concrete-Single-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #13           | [Concrete Multi Line Class](User-Story/Concrete-Multi-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #13           | [Compatibility with Editor](User-Story/Compatibility-With-Editor)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
 
 
 
