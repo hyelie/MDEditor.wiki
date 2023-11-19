@@ -16,6 +16,7 @@ Author : [이름](@userid)
 
 ## Agenda
 지난 회의 이후 각자 진행 상황
+이터2 데모 시간
 
 ## Meeting Notes
 회의 내용에 관해 작성
