@@ -17,4 +17,4 @@
 |            | [Markdown Link Syntax](/User-Story/Markdown Link Syntax)                         |         | 2 units   | 2        |                             |
 |            | [Markdown Ordered List Syntax](/User-Story/Markdown Ordered List Syntax)                         |         | 2 units   | 2        |                             |
 |            | [Markdown Unordered List Syntax](/User-Story/Markdown Unordered List Syntax)                         |         | 2 units   | 2        |  
-|            | [Markdown Unordered List Syntax](/User-Story/Markdown Unordered List Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Complete text synchronization between Editor and Markdown](/User-Story/Complete text synchronization between Editor and Markdown)                         |         | 2 units   | 2        |                             |
