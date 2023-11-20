@@ -1,8 +1,8 @@
-## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
-Author : [이름](@userid)
+## Minutes of Meetings on [11-20-2023 22:00 ~ 23:00]
+Author : [Shin Donghun](@sdh728)
 
 #### Venue
-장소에 관해 작성
+Microsoft Teams
 
 #### Members in Present
 | Name         | Attendance        | Role |
@@ -15,11 +15,31 @@ Author : [이름](@userid)
 | Yonghwan Kim | O                 |      |
 
 ## Agenda
-이터2 데모 시간 - 금요일 08시즘
-지난 회의 이후 각자 진행 상황
+Time fix for Iteration 2 
+
+Progress
 
 ## Meeting Notes
-회의 내용에 관해 작성
+Time fix for Iteration 2 - 23-11-2023(Thu) 21:00 At CHANGeUP Ground 5f meeting room C1
+
+Progress
+
+- [Hyeli Jeong](@hyelie)
+  - show textpane on editor
+  - add key listener to modify textpane list
+- [Donghun Shin](@sdh728)
+  - import commonMark Library to project
+  - add util function converts markdown to html
+- [Minsu Sun](@poodding397)
+  - pair coding with [Hyeonsik Ham](@hhs0515) implement single/multi block roughly
+- [Hyeonsik Ham](@hhs0515)
+  - pair coding with [Minsu Sun](@poodding397) implement single/multi block roughly
+- [Hawoo Jung](@howru0321)
+  - synchronization editor markdown
+  - delete sync when file saves in raw editor
+      - editor changes roll-back happens 
+- [Yonghwan Kim](@kyh102824)
+  - 
 
 ## Deliverables by next meeting
-다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
+Next Meeting - 23-11-2023(Thu) before Iteration(if possible)
