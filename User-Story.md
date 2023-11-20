@@ -17,4 +17,5 @@
 |            | [Markdown Link Syntax](/User-Story/Markdown Link Syntax)                         |         | 2 units   | 2        |                             |
 |            | [Markdown Ordered List Syntax](/User-Story/Markdown Ordered List Syntax)                         |         | 2 units   | 2        |                             |
 |            | [Markdown Unordered List Syntax](/User-Story/Markdown Unordered List Syntax)                         |         | 2 units   | 2        |  
-| #9           | [Complete text synchronization between Editor and Markdown](/User-Story/Complete text synchronization between Editor and Markdown)                         |         | 5 units   | 1        |                             |
+| #9         | [Complete text synchronization between Editor and Markdown](/User-Story/Complete text synchronization between Editor and Markdown)                         |         | 5 units   | 1        |                             |
+| #9         | [Delete Listener Listening to Markdown Save Signals](/User-Story/Delete Listener Listening to Markdown Save Signals)                         |         | 1 units   | 2        |                             |
