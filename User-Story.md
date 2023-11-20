@@ -16,4 +16,5 @@
 |            | [Markdown Italic Syntax](/User-Story/Markdown Italic Syntax)                         |         | 2 units   | 2        |                             |
 |            | [Markdown Link Syntax](/User-Story/Markdown Link Syntax)                         |         | 2 units   | 2        |                             |
 |            | [Markdown Ordered List Syntax](/User-Story/Markdown Ordered List Syntax)                         |         | 2 units   | 2        |                             |
+|            | [Markdown Unordered List Syntax](/User-Story/Markdown Unordered List Syntax)                         |         | 2 units   | 2        |  
 |            | [Markdown Unordered List Syntax](/User-Story/Markdown Unordered List Syntax)                         |         | 2 units   | 2        |                             |
