@@ -33,7 +33,7 @@ Progress
 - [Minsu Sun](@poodding397)
   - pair coding with [Hyeonsik Ham](@hhs0515) implement single/multi block roughly
 - [Hyeonsik Ham](@hhs0515)
-  - pair coding with [Minsu Sun](@poodding397) implement single/multi block roughly
+  - pair coding with [Minsu Sun](@poodding397) implement block hierachy/event roughly
 - [Hawoo Jung](@howru0321)
   - synchronization editor markdown
   - delete sync when file saves in raw editor
