@@ -7,16 +7,16 @@ Author : [이름](@userid)
 #### Members in Present
 | Name         | Attendance        | Role |
 | ------------ | ----------------- | ---- |
-| Hyeil Jeong  | O or X            |      |
-| Donghun Shin |                   |      |
-| Minsu Sun    |                   |      |
-| Hawoo Jung   |                   |      |
-| Hyeonsik Ham |                   |      |
-| Yonghwan Kim |                   |      |
+| Hyeil Jeong  | O                 |      |
+| Donghun Shin | O                 |      |
+| Minsu Sun    | O                 |      |
+| Hawoo Jung   | O                 |      |
+| Hyeonsik Ham | O                 |      |
+| Yonghwan Kim | O                 |      |
 
 ## Agenda
+이터2 데모 시간 - 금요일 08시즘
 지난 회의 이후 각자 진행 상황
-이터2 데모 시간
 
 ## Meeting Notes
 회의 내용에 관해 작성
