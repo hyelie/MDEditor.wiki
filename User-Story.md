@@ -1,6 +1,6 @@
 | Issue Number | Title                                                                                    | Actual  | Estimated | Priority | Author                                               |
 | ------------ | ---------------------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------------------------------------- |
-| #7           | [Create Two Tabs](/User-Story/Create two taps)                                            
+| #7           | [Create Two Tabs](/User-Story/Create two taps)       
 | 1 units | 1 units   | 1        | [Yonghwan Kim](@kyh102824)
 | #6           | [Open markdown custom editor](/User-Story/Open markdown custom editor)                   | 3 units | 4 units   | 1        | [Hyeli Jeong](@hyelie)                               |
 | #6           | [Put content into custom editor](/User-Story/Put content into custom editor)             | 2 units | 2 units   | 1        | [Hyeli Jeong](@hyelie)                               |
