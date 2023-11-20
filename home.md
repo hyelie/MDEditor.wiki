@@ -91,6 +91,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 
 
 
+
 #### [Iteration 2](Progress Report/Iteration-2-Progress-Report)
 ##### User Story
 
@@ -102,6 +103,8 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #13           | [Concrete Multi Line Class](User-Story/Concrete-Multi-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
 | #13           | [Compatibility with Editor](User-Story/Compatibility-With-Editor)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
 |            | [Block classification from Editor](User-Story/Block-Classification-From-Editor)     |          | 4 units   | 1 |           |
+| #9         | [Complete text synchronization between Editor and Markdown](/User-Story/Complete text synchronization between Editor and Markdown)                         |         | 5 units   | 1        |                             |
+| #9         | [Delete Listener Listening to Markdown Save Signals](/User-Story/Delete Listener Listening to Markdown Save Signals)                         |         | 1 units   | 2        |                             |
 
 
 
