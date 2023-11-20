@@ -18,6 +18,7 @@ Microsoft Teams
 Time fix for Iteration 2 
 
 Progress
+
 #head
 
 ## Meeting Notes
