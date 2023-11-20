@@ -1,6 +1,7 @@
 ##### [Home](./home)
 
 ##### Documentations
+
 - [Development Policy](./Development-Policy)
 - [Troubleshootings](./Troubleshootings)
 - [User Story](./User-Story)
@@ -8,33 +9,39 @@
 - [Contract](./Team-Contract)
 
 ##### Progress Report
-###### [Progress Report Template](Progress Report/Progress-Report-Template)
-- [Iteration 1](Progress Report/Iteration-1-Progress-Report)
-- [Iteration 2](Progress Report/Iteration-2-Progress-Report)
-- [Iteration 3](Progress Report/Iteration-3-Progress-Report)
+
+###### [Progress Report Template](Progress%20Report/Progress-Report-Template)
+
+- [Iteration 1](Progress%20Report/Iteration-1-Progress-Report)
+- [Iteration 2](Progress%20Report/Iteration-2-Progress-Report)
+- [Iteration 3](Progress%20Report/Iteration-3-Progress-Report)
 
 ##### Minutes of Meetings
+
 ###### [Minutes of Meetings Template](Minutes-of-Meeting//Minutes-of-Meetings-Template)
 
-<details><summary>Iteration 1</summary>
+<details>
+<summary>Iteration 1</summary>
 
 1. [Minutes of meeting held on 11-03-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-03-2023)
 2. [Minutes of meeting held on 11-06-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-06-2023)
 3. [Minutes of meeting held on 11-08-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-08-2023)
 4. [Minutes of meeting held on 11-13-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-13-2023)
 5. [Minutes of meeting held on 11-14-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-14-2023)
+6. [Minutes of meeting held on 11-16-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-16-2023)
+7. [Minutes of meeting held on 11-20-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-20-2023)
 
 </details>
 
-<details><summary>Iteration 2</summary>
+<details>
+<summary>Iteration 2</summary>
 
 1. [Minutes of meeting held on 11-16-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-16-2023)
 2. [Minutes of meeting held on 11-20-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-20-2023)
 
 </details>
 
-<details><summary>Iteration 3</summary>
-
-</details>
+<details>
+<summary>Iteration 3</summary></details>
 
 ##### [All Wiki Pages](./pages)
