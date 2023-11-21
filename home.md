@@ -107,6 +107,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #9           | [Delete Listener Listening to Markdown Save Signals](User-Story/Delete Listener Listening to Markdown Save Signals)     |          | 1 units   | 2 | [Hawoo Jung](@howru0321) |
 | #9           | [Applying Editor's Modifications to .md Files](User-Story/Applying Editor's Modifications to .md Files)     |          | 3 units   | 1 | [Hawoo Jung](@howru0321) |
 | #9           | [Save Editor's Modifications](User-Story/Save Editor's Modifications)     |          | 3 units   | 1 | [Hawoo Jung](@howru0321) |
+| #14           | [Apply CSS to editor](User-Story/Apply-CSS-to-editor)     |   2 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie) |
 
 
 
