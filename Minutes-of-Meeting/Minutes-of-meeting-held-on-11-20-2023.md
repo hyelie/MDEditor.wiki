@@ -39,7 +39,7 @@ Progress
   - delete sync when file saves in raw editor
       - editor changes roll-back happens 
 - [Yonghwan Kim](@kyh102824)
-  - 
+  - coding with [Minsu Sun](@poodding397), [Hyeonsik Ham](@hhs0515) implement block event handler
 
 ## Deliverables by next meeting
 Next Meeting - 23-11-2023(Thu) before Iteration(if possible)
