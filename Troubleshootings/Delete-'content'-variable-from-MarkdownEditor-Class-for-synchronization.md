@@ -31,3 +31,6 @@ The problem is that the time when the `content` is updated is when the tab is ch
 ![image](uploads/c26a92663fff5c2904016565a67a3230/image.png)
 
 If the editor tries to end the project without moving the tab after modifying the text, the `getComponent()` function is called and the `content` is set to the editor's text rather than the latest value, causing the correction to be rolled back.
+
+## Solution
+### Define scrollPane as final
