@@ -127,22 +127,6 @@ For the **safety of main**, modify the project in each branch.
 git checkout -b newFeature # Create the newFeature branch and use that branch
 ```
 
-When committing, use stash and rebase basically. You need to commit frequently to avoid many conflicts.
-
-Below is how to resolve commit conflicts. Please follow the steps below before every push until you get used to it. The reason why we use git rebase instead of git merge is because it makes my git log cleaner.
-```
-git add .
-git stash                         # Save all changes you made to stash
-git fetch origin develop          # Fetch new changes so far from develop branch
-git rebase -i origin/develop      # Get commits made by people on remote
-git stash pop                     # Retrieve saved information from stash.
-git add [file name or .]          # Add files resolved after interactive conflict resolution.
-git rebase --continue             # After add, continue and repeat until the rebase is finished. (If you do it all at once, you only need to add and rebase --continue once.)
-git commit                        # Make your commit
-git push                          # Push to your remote branch (later create a pull request)
-```
-- In this way, all changes made by other people are reflected and your own commit is overwritten. After that, you can resolve rebasing conflicts by going into each file.
-- Now go to your own branch on the GitLab homepage and create a Pull Request.
 - **All merge or pull request must be done after all test cases are passed!**
 
 <details>
@@ -150,11 +134,5 @@ git push                          # Push to your remote branch (later create a p
 
 **메인의 안전**을 위해 각 브랜치에서 코드를 수정해야 합니다.
 
-커밋 시에는 기본적으로 **stash와 rebase를 사용**합니다. 많은 충돌을 피하려면 **자주 커밋**해야 합니다.
-
-다음은 커밋 충돌을 해결하는 방법입니다. 익숙해질 때까지 매번 푸시하기 전에 아래 단계를 따르십시오. git merge 대신 git rebase를 사용하는 이유는 git log를 더 깔끔하게 만들기 때문입니다.
-
-- 이렇게 하면 다른 사람이 변경한 내용이 모두 반영된 상태로 자신이 커밋한 내용은 덮어쓰게 됩니다. 그런 다음 각 파일로 이동하여 rebasing conflict를 해결할 수 있습니다.
-- 이제 GitLab 홈페이지에서 자신의 브랜치로 이동하여 Pull Request를 생성하세요.
 - **모든 병합 또는 풀 요청은 모든 테스트 케이스를 통과한 후에 수행되어야 합니다!**
 </details>
