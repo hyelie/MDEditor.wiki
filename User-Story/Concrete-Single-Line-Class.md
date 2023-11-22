@@ -1,2 +1,2 @@
-- Implement specific features for the single line blocks ( head, text, image, divider )
+- Implement specific features for the single line blocks ( head, text, image, divider, checkbox )
 - Implement corresponding key event listener to have appropriate actions in the editor
