@@ -1,26 +1,29 @@
-## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
-Author : [이름](@userid)
+## Minutes of Meetings on [11-23-2023 20:00 ~ hh:mm]
+Author : [Donghun Shin](@sdh728)
 
 #### Venue
-장소에 관해 작성
+CHANGeUP Ground 5F Meeting room C1
 
 #### Members in Present
 | Name         | Attendance        | Role |
 | ------------ | ----------------- | ---- |
-| Hyeil Jeong  | O or X            |      |
-| Donghun Shin |                   |      |
-| Minsu Sun    |                   |      |
-| Hawoo Jung   |                   |      |
-| Hyeonsik Ham |                   |      |
-| Yonghwan Kim |                   |      |
+| Hyeil Jeong  | O                 |      |
+| Donghun Shin | O                 |      |
+| Minsu Sun    | O                 |      |
+| Hawoo Jung   | O                 |      |
+| Hyeonsik Ham | O                 |      |
+| Yonghwan Kim | O                 |      |
 
 ## Agenda
-지난 회의 이후 각자 진행 상황
-각자 user story 작성하기
-iter 3 계획 : 역할 이제 바뀝니다
+Progress
+Write User Story
+iter 3 : Change roles from Iteration 3
 
 ## Meeting Notes
-회의 내용에 관해 작성
+Progress
+
+Write User Story
+
 
 ## Deliverables by next meeting
-다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
+Next Meeting Next Monday(27-11-23) 21:00
