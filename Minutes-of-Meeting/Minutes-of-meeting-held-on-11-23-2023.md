@@ -16,7 +16,7 @@ CHANGeUP Ground 5F Meeting room C1
 
 ## Agenda
 - Progress
-    - Write User Story 
+- Write User Story 
 - iter 3 : Change roles from Iteration 3
 - Solve Conflicts
 
