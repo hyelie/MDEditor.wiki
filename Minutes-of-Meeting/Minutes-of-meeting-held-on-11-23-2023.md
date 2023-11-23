@@ -15,10 +15,10 @@ CHANGeUP Ground 5F Meeting room C1
 | Yonghwan Kim | O                 |      |
 
 ## Agenda
-Progress
-Write User Story
-iter 3 : Change roles from Iteration 3
-Solve Conflicts
+- Progress
+    - Write User Story 
+- iter 3 : Change roles from Iteration 3
+- Solve Conflicts
 
 ## Meeting Notes
 - Progress
@@ -32,7 +32,7 @@ Solve Conflicts
     - [Hawoo Jung](@howru0321), [Hyeonsik Ham](@hhs0515) - KeyListener/MouseListener
     - [Minsu Sun](@poodding397), [Hyeil Jeong](@hyelie) - indents, tests, prefix test function
 
-
+- Solved Conflicts between 'develop' & 'BlockBase' and merged.
 
 ## Deliverables by next meeting
 Next Meeting Next Monday(27-11-23) 21:00
