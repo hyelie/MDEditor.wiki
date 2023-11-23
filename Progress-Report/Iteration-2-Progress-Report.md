@@ -9,7 +9,7 @@
 4. Implement our features (**Work In Process**)
 
 ### Define Block Structure
-<div align="center"><img src="uploads/e7667a10819961143c781279262d3656/image.png" style="width: 50%; height: auto;"></div>
+<div align="center"><img src="uploads/e7667a10819961143c781279262d3656/image.png" style="width: 20%; height: auto;"></div>
 
 ##### User Story
 - Expcted Speed: `1 unit/hour`
