@@ -10,6 +10,7 @@
 
 ##### User Story
 - Expcted Speed: `1 unit/hour`
+
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
 | ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
 | #14          | [Multi line editor](User-Story/Multi-line-text-editor)     |   11 units       | 4 units   | 1 | [Hyeli Jeong](@hyelie) |
