@@ -8,6 +8,9 @@
 3. Implement specific block features (**TODO**)
 4. Implement our features (**Work In Process**)
 
+### Define Block Structure
+![image](uploads/e7667a10819961143c781279262d3656/image.png)
+
 ##### User Story
 - Expcted Speed: `1 unit/hour`
 
