@@ -90,8 +90,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #3           | [Convert Markdown to HTML](User-Story/Convert Markdown to HTML)     |          | 4 units   | 1        | [Minsu Sun](@poodding397) |
 | #7           | [Convert Markdown to HTML](User-Story/Convert Markdown to HTML)     |          | 4 units   | 1        | [Yonghwan Kim](@kyh102824) |
 
-
-### Iteration 2
+#### [Iteration 2](Progress Report/Iteration-2-Progress-Report)
 ##### User Story
 
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
@@ -110,6 +109,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #14           | [Append key listener to JTextPane](User-Story/Append key listener to JTextPane)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
 | #12           | [Implement Block Manager](User-Story/Define-BlockManager-Class)     |   4 units       | 4 units   | 2 | [Yonghwan Kim](@kyh102824) |
 
+#### [Iteration 3](Progress Report/Iteration-3-Progress-Report)
 
 ## Minutes of Meetings
 
