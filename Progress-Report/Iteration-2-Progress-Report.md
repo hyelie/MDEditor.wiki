@@ -4,12 +4,12 @@
 
 ### Iteration 2 Objectives & What we have done
 1. Re-organize and construct the structure of blocks for md block. (**DONE**)
-2. Specify the block structure (**Work In Process**)
+2. Specify the block structure (**DONE**)
 3. Implement specific block features (**TODO**)
 4. Implement our features (**Work In Process**)
 
 ### Define Block Structure
-![image](uploads/e7667a10819961143c781279262d3656/image.png)
+<div align="center"><img src="uploads/e7667a10819961143c781279262d3656/image.png" style="width: 50%; height: auto;"></div>
 
 ##### User Story
 - Expcted Speed: `1 unit/hour`
@@ -29,7 +29,7 @@
 | #14          | [Apply CSS to editor](User-Story/Apply-CSS-to-editor)     |   2 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie) |
 | #14          | [Append key listener to JTextPane](User-Story/Append key listener to JTextPane)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
 | #12          | [Implement Block Manager](User-Story/Define-BlockManager-Class)     |   4 units       | 4 units   | 2 | [Yonghwan Kim](@kyh102824) |
-| #10 , #11          | [Add Markdown(string) to html Util Function](User-Story/Add-Markdown(string)-to-html-Util-Function)     |   1 units       | 1 units   | 1 | [Donghun Shin](@sdh728) |
+| #11          | [Add Markdown(string) to html Util Function](User-Story/Add-Markdown(string)-to-html-Util-Function)     |   1 units       | 1 units   | 1 | [Donghun Shin](@sdh728) |
 
 ##### Feedback
 (fill after the iteration meetings ...)
