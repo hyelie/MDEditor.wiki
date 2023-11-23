@@ -1,0 +1,1 @@
+- Manager could determine the which block to create or hold according to the md text
