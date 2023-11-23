@@ -12,3 +12,8 @@ Block requests BlockManager by using BlockEvent.
 4. OUTFOCUS_BLOCK_DOWN
 
    When any Block gets `VK_DOWN` at the last caret position of the block, BlockManager moves focus to next block if possible.
+
+
+![image](uploads/252b5e66f173232a122aee679cfdbf41/image.png)
+![image](uploads/66812f41efe223224839bcf26f5f6324/image.png)
+
