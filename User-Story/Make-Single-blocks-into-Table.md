@@ -1,0 +1,2 @@
+* Make Two Serial single blocks into table if two serial row has "text|text|..." \\n "---|---|..." form.
+* merge into a table the serial rows that has "text|text|..." \\n "---|---|..." \\n  "text|text|..." \\n "text|text|..." \\n ... form
