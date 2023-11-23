@@ -11,6 +11,8 @@
 ### Define Block Structure
 <div align="center"><img src="uploads/e7667a10819961143c781279262d3656/image.png" style="width: 20%; height: auto;"></div>
 
+![Screenshot_20231123-205226_Samsung_Notes](uploads/5351127736481913541f09983e8cd5fc/Screenshot_20231123-205226_Samsung_Notes.jpg)
+
 ##### User Story
 - Expcted Speed: `1 unit/hour`
 
