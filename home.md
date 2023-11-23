@@ -108,6 +108,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #9           | [Save Editor's Modifications](User-Story/Save Editor's Modifications)     |          | 3 units   | 1 | [Hawoo Jung](@howru0321) |
 | #14           | [Apply CSS to editor](User-Story/Apply-CSS-to-editor)     |   2 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie) |
 | #14           | [Append key listener to JTextPane](User-Story/Append key listener to JTextPane)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
+| #12           | [Implement Block Manager](User-Story/Define-BlockManager-Class)     |   4 units       | 4 units   | 2 | [Yonghwan Kim](@kyh102824) |
 
 
 ## Minutes of Meetings
