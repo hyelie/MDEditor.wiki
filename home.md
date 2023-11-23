@@ -91,22 +91,6 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #7           | [Convert Markdown to HTML](User-Story/Convert Markdown to HTML)     |          | 4 units   | 1        | [Yonghwan Kim](@kyh102824) |
 
 
-
-#### [Iteration 2](Progress Report/Iteration-2-Progress-Report)
-#### [Iteration 3](Progress Report/Iteration-3-Progress-Report)
-
-
-## Minutes of Meetings
-
-##### [Minutes of Meetings Template](Minutes-of-Meeting/Minutes-of-Meetings-Template)
-
-### Iteration 1
-1. [Minutes of meeting held on 11-03-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-03-2023)
-2. [Minutes of meeting held on 11-06-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-06-2023)
-3. [Minutes of meeting held on 11-08-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-08-2023)
-4. [Minutes of meeting held on 11-13-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-13-2023)
-5. [Minutes of meeting held on 11-14-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-14-2023)
-
 ### Iteration 2
 ##### User Story
 
