@@ -1,6 +1,6 @@
 ### Iteration 2
 - Due Date: ~ 2023.11.23
-- Meeting: 2023.11.23 21:00 PM @ChangeUP Ground
+- Meeting: 2023.11.23 21:00 PM @ ChangeUP Ground
 
 ### Iteration 2 Objectives & What we have done
 1. Re-organize and construct the structure of blocks for md block. (**DONE**)
