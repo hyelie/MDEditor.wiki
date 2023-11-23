@@ -5,3 +5,7 @@ reason, how you solved it, etc.
 - [JTextPane is not editable](/Troubleshootings/JTextPane-is-not-editable)
 - [Swing component not load in GUI](/Troubleshootings/Swing-component-not-load-in-GUI)
 - [Delete 'content' variable from MarkdownEditor Class for synchronization](/Troubleshootings/Delete 'content' variable from MarkdownEditor Class for synchronization)
+
+### Block Behavior
+- [Block uses `VK_ENTER` in both jTextPane and BlockManager](/Troubleshootings/Block-uses-VK_ENTER-in-both-jTextPane-and-BlockManager)
+- [Block losts mdText when clicked](/Troubleshootings/Block-losts-mdText-when-clicked)
