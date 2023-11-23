@@ -38,4 +38,8 @@
 | #10 , #11          | [Add Markdown(string) to html Util Function](User-Story/Add-Markdown(string)-to-html-Util-Function)     |   1 units       | 1 units   | 1 | [Donghun Shin](@sdh728) |
 
 ##### Feedback
-(fill after the iteration meetings ...)
+- Try to implement with TDD(Test Driven Development)
+- Try to pair-code fully
+- Try to rotate the pair members
+- Don't forget to mention about the pair-coding on the commit message
+- Try to satisfy the criteria on the documents
