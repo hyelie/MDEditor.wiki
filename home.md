@@ -108,6 +108,40 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 5. [Minutes of meeting held on 11-14-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-14-2023)
 
 ### Iteration 2
+##### User Story
+
+| Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
+| ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
+| #14           | [Multi line editor](User-Story/Multi-line-text-editor)     |   11 units       | 4 units   | 1 | [Hyeli Jeong](@hyelie) |
+| #13           | [Define Block class](User-Story/Define-Block-Class)     |   2 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #15           | [Concrete Single Line Class](User-Story/Concrete-Single-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #15           | [Concrete Multi Line Class](User-Story/Concrete-Multi-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #15           | [Compatibility with Manager](User-Story/Compatibility-With-Manager)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #15           | [Block classification from Manager](User-Story/Block-Classification-From-Manager)     |          | 4 units   | 1 |           |
+| #9           | [Complete text synchronization between Editor and Markdown](User-Story/Complete text synchronization between Editor and Markdown)     |          | 5 units   | 1 | [Hawoo Jung](@howru0321) |
+| #9           | [Delete Listener Listening to Markdown Save Signals](User-Story/Delete Listener Listening to Markdown Save Signals)     |          | 1 units   | 2 | [Hawoo Jung](@howru0321) |
+| #9           | [Applying Editor's Modifications to .md Files](User-Story/Applying Editor's Modifications to .md Files)     |          | 3 units   | 1 | [Hawoo Jung](@howru0321) |
+| #9           | [Save Editor's Modifications](User-Story/Save Editor's Modifications)     |          | 3 units   | 1 | [Hawoo Jung](@howru0321) |
+| #14           | [Apply CSS to editor](User-Story/Apply-CSS-to-editor)     |   2 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie) |
+| #14           | [Append key listener to JTextPane](User-Story/Append key listener to JTextPane)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
+
+
+## Minutes of Meetings
+
+##### [Minutes of Meetings Template](Minutes-of-Meeting/Minutes-of-Meetings-Template)
+
+### Iteration 1
+1. [Minutes of meeting held on 11-03-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-03-2023)
+2. [Minutes of meeting held on 11-06-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-06-2023)
+3. [Minutes of meeting held on 11-08-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-08-2023)
+4. [Minutes of meeting held on 11-13-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-13-2023)
+5. [Minutes of meeting held on 11-14-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-14-2023)
+
+
+### Iteration 2
+1. [Minutes of meeting held on 11-16-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-16-2023)
+2. [Minutes of meeting held on 11-20-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-20-2023)
+3. [Minutes of meeting held on 11-23-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-23-2023)
 
 
 ### Iteration 3
