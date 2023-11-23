@@ -99,7 +99,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #13           | [Define Block class](User-Story/Define-Block-Class)     |   2 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
 | #15           | [Concrete Single Line Class](User-Story/Concrete-Single-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
 | #15           | [Concrete Multi Line Class](User-Story/Concrete-Multi-Line-Class)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
-| #15           | [Compatibility with Manager](User-Story/Compatibility-With-Manager)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397) |
+| #15           | [Compatibility with Manager](User-Story/Compatibility-With-Manager)     |          | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Minsu Sun](@poodding397)<br/>[Yonghwan Kim](@kyh102824) |
 | #15           | [Block classification from Manager](User-Story/Block-Classification-From-Manager)     |          | 4 units   | 1 |           |
 | #9           | [Complete text synchronization between Editor and Markdown](User-Story/Complete text synchronization between Editor and Markdown)     |          | 5 units   | 1 | [Hawoo Jung](@howru0321) |
 | #9           | [Delete Listener Listening to Markdown Save Signals](User-Story/Delete Listener Listening to Markdown Save Signals)     |          | 1 units   | 2 | [Hawoo Jung](@howru0321) |
