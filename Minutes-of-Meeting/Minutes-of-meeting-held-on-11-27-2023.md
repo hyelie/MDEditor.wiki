@@ -1,4 +1,4 @@
-## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
+## Minutes of Meetings on [11-27-2023 21:00 ~ hh:mm]
 Author : [Hyeil Jeong](@hyelie)
 
 #### Venue
