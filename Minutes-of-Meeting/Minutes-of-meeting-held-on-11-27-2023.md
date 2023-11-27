@@ -28,6 +28,8 @@ CHANGeUP Ground 5F meeting room C1 / Microsoft Teams
   - Planning leader changed to maintainer, team leader changed to owner
 - Debugging
   - Debug focus listening
+    - Mouse click focus event / outfocus event
+    - Arrow button focus event / outfocus event
   - Render markdown&html while changing focus
 
 ## Deliverables by next meeting
