@@ -42,7 +42,10 @@
 </details>
 
 <details>
-<summary>Iteration 3</summary></details>
+<summary>Iteration 3</summary>
+
 1. [Minutes of meeting held on 11-27-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-27-2023)
+</details>
+
 
 ##### [All Wiki Pages](./pages)
