@@ -14,11 +14,19 @@ CHANGeUP Ground 5F meeting room C1 / Microsoft Teams
 | Hyeonsik Ham |     O              |      |
 | Yonghwan Kim |      O             |      |
 
-## Agenda
-회의 주제에 관해 작성
+## Agenda & Meeting Notes
+- Progress/Changes
+  - [Hawoo Jung](@howru0321), [Hyeonsik Ham](@hhs0515)
+    - KeyListener/MouseListener
+  - [Yonghwan Kim](@kyh102824), [Donghun Shin](@sdh728)
+    - Devised method to implement MultiBlock <=> SingleBlock converting
+      - Check prefix by going through the entire string
+  - [Minsu Sun](@poodding397), [Hyeil Jeong](@hyelie)
+    - We couldn’t talk about it yet because the time wasn’t right.
+      - Things to do: indents, tests, prefix test function
+- Change permissions
+  - Planning leader changed to maintainer, team leader changed to owner
 
-## Meeting Notes
-회의 내용에 관해 작성
 
 ## Deliverables by next meeting
-다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
+Next meeting: Thursday 20:00 + offline
