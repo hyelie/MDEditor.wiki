@@ -31,4 +31,4 @@ CHANGeUP Ground 5F meeting room C1 / Microsoft Teams
   - Render markdown&html while changing focus
 
 ## Deliverables by next meeting
-Next meeting: Thursday 20:00, both offline & offline
+Next meeting: Thursday 20:00, both online & offline
