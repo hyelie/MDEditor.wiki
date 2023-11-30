@@ -115,7 +115,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
 | ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
-| #27           | [Apply CSS to editor](User-Story/Apply-CSS-to-editor)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
+| #27           | [Provide HTML with CSS](User-Story/Provide-HTML-with-CSS)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
 | #22           | [Implement block list initialization](User-Story/Implement-block-list-initialization)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie)<br/>[Minsu Sun](@poodding397) |
 | #24           | [Implement saving block list to markdown list](User-Story/Implement-saving-block-list-to-markdown-list)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie)<br/>[Minsu Sun](@poodding397) |
 
