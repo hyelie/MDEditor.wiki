@@ -8,14 +8,15 @@ Author : [Hyeil Jeong](@hyelie)
 | Name         | Attendance        | Role |
 | ------------ | ----------------- | ---- |
 | Hyeil Jeong  | O or X            |      |
-| Donghun Shin |                   |      |
-| Minsu Sun    |                   |      |
-| Hawoo Jung   |                   |      |
-| Hyeonsik Ham |                   |      |
-| Yonghwan Kim |                   |      |
+| Donghun Shin |     O              |      |
+| Minsu Sun    |  O                 |      |
+| Hawoo Jung   |     O              |      |
+| Hyeonsik Ham |  O                 |      |
+| Yonghwan Kim |   O                |      |
 
 ## Agenda
 indent (prefix) 존폐 여부
+
 클릭했을 때 수정 위치 바뀌는 것
 
 ## Meeting Notes
