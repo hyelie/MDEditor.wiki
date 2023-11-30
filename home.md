@@ -111,6 +111,14 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #10 , #11          | [Add Markdown(string) to html Util Function](User-Story/Add-Markdown(string)-to-html-Util-Function)     |   1 units       | 1 units   | 1 | [Donghun Shin](@sdh728) |
 
 #### [Iteration 3](Progress Report/Iteration-3-Progress-Report)
+##### User Stroy
+
+| Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
+| ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
+| #27           | [Apply CSS to editor](User-Story/Apply-CSS-to-editor)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
+| #22           | [Implement block list initialization](User-Story/Implement-block-list-initialization)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie)<br/>[Minsu Sun](@poodding397) |
+| #24           | [Implement saving block list to markdown list](User-Story/Implement-saving-block-list-to-markdown-list)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie)<br/>[Minsu Sun](@poodding397) |
+
 
 ## Minutes of Meetings
 
