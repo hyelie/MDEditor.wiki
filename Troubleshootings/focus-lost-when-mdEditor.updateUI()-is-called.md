@@ -23,5 +23,5 @@ case OUTFOCUS_CLICKED ->{
                     blockList.get(idx).requestFocusInWindow();
                 });
                 blockOnFocus = blockList.get(idx);
-            }
+            }Troubleshhootings/focus lost when mdEditor.updateUI() is called
 ```
