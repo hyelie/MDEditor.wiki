@@ -141,3 +141,4 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 ### Iteration 3
 1. [Minutes of meeting held on 11-27-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-27-2023)
 2. [Minutes of meeting held on 11-30-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-11-30-2023)
+3. [Minutes of meeting held on 12-04-2023](Minutes-of-Meeting/Minutes-of-meeting-held-on-12-04-2023)
