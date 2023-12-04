@@ -28,7 +28,8 @@ TODO:
 - Table detector (new Block type?)
 - TRANSFORM_SINGLE, TRANSFORM_MULTI
 - CSS margin
+- Increase test coverage rate
 
 
 ## Deliverables by next meeting
-12/7 (Thr) 14:00~ @ CSE building
+12/7 (Thr) 14:00~ @CSE building
