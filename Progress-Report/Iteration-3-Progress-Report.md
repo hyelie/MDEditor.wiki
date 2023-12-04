@@ -31,3 +31,5 @@
 (fill after the iteration meetings ...)
 - update the document for how much we implemented i.e. functionalities ...
 - -> the document can be useful when final presentation in class
+- make sure to show or report the percentage of the coverage on final
+- add black box testing
