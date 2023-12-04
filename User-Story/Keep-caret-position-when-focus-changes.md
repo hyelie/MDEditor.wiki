@@ -1,0 +1,1 @@
+When a user changes focus by NEW_BLOCK/DELETE_BLOCK event, cursor(caret) moves to other block appropriately.
