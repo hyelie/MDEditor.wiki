@@ -20,7 +20,7 @@ Iteration meeting
  - TDD
  - What we have done
  - pair programming
- - test coverage and 
+ - test coverage and issue on jacoco report
 
 ## Meeting Notes
 TODO:
