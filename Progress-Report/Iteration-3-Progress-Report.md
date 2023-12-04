@@ -8,8 +8,12 @@
 3. Block Separation (**Work In Process**)
 4. Keyboard, Mouse Listener (**Work In Process**)
 
+### Pairs
+- Pair #1 : [Yonghwan Kim](@kyh102824) / [Hyeonsik Ham](@hhs0515)
+- Pair #2 : [Hawoo Jung](@howru0321) / [Hyeonsik Ham](@hhs0515)
+- Pair #3 : [Hyeli Jeong](@hyelie) / [Minsu Sun](@poodding397)
 
-##### User Story
+### User Story
 - Expcted Speed: `1 unit/hour`
 
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
