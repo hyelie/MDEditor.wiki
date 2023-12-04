@@ -118,6 +118,9 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #27           | [Provide HTML with CSS](User-Story/Provide-HTML-with-CSS)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie) |
 | #22           | [Implement block list initialization](User-Story/Implement-block-list-initialization)     |   3 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie)<br/>[Minsu Sun](@poodding397) |
 | #24           | [Implement saving block list to markdown list](User-Story/Implement-saving-block-list-to-markdown-list)     |   3 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie)<br/>[Minsu Sun](@poodding397) |
+| #18           | [Add UPDATE_BLOCK block event](User-Story/Add-UPDATE_BLOCK-block-event)     |   3 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Hawoo Jung](@howru0321) |
+| #20           | [Keep caret position when focus changes](User-Story/Keep-caret-position-when-focus-changes)     |   6 units       | 5 units   | 1 | [Hawoo Jung](@howru0321)<br/>[Hyeonsik Ham](@hhs0515) |
+| #20           | [Implement MultiLineBlock keyboard listener](User-Story/Implement-MultiLineBlock-keyboard-listener)     |   6 units       | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Hawoo Jung](@howru0321) |
 
 
 ## Minutes of Meetings
