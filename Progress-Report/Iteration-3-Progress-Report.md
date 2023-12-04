@@ -33,3 +33,4 @@
 - -> the document can be useful when final presentation in class
 - make sure to show or report the percentage of the coverage on final
 - add black box testing
+- make a clue for TDD
