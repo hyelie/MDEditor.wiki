@@ -29,3 +29,5 @@
 
 ##### Feedback
 (fill after the iteration meetings ...)
+- update the document for how much we implemented i.e. functionalities ...
+- -> the document can be useful when final presentation in class
