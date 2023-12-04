@@ -19,5 +19,16 @@ Iteration meeting
 
 ## Meeting Notes
 
+TODO:
+- Click in the middle of Block
+- KEY_UP/KEY_DOWN in the middle of MultiLineBlock
+- Ordered List
+- MultiLineBlock keyListener (Especially `ENTER` problems)
+- Applying CSS twice issues
+- Table detector (new Block type?)
+- TRANSFORM_SINGLE, TRANSFORM_MULTI
+- CSS margin
+
 
 ## Deliverables by next meeting
+12/7 (Thr) 14:00~ @ CSE building
