@@ -12,13 +12,17 @@ CHANGeUP Ground 5F meeting room C1
 | Minsu Sun    | O                  |      |
 | Hawoo Jung   |       O            |      |
 | Hyeonsik Ham | O                  |      |
-| Yonghwan Kim |  O                 |      |
+| Yonghwan Kim |  X (Contacted to TA)                 |      |
 
 ## Agenda
 Iteration meeting
+ - Demo our project
+ - TDD
+ - What we have done
+ - pair programming
+ - test coverage and 
 
 ## Meeting Notes
-
 TODO:
 - Click in the middle of Block
 - KEY_UP/KEY_DOWN in the middle of MultiLineBlock
@@ -29,7 +33,6 @@ TODO:
 - TRANSFORM_SINGLE, TRANSFORM_MULTI
 - CSS margin
 - Increase test coverage rate
-
 
 ## Deliverables by next meeting
 12/7 (Thr) 14:00~ @CSE building
