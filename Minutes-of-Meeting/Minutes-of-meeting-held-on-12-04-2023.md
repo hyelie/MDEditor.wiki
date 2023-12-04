@@ -23,7 +23,7 @@ Iteration meeting
  - test coverage and issue on jacoco report
 
 ## Meeting Notes
-TODO:
+TODO: assigned to each person and issue board
 - Click in the middle of Block
 - KEY_UP/KEY_DOWN in the middle of MultiLineBlock
 - Ordered List
