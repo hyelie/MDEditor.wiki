@@ -121,6 +121,8 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #18           | [Add UPDATE_BLOCK block event](User-Story/Add-UPDATE_BLOCK-block-event)     |   3 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Hawoo Jung](@howru0321) |
 | #20           | [Keep caret position when focus changes](User-Story/Keep-caret-position-when-focus-changes)     |   6 units       | 5 units   | 1 | [Hawoo Jung](@howru0321)<br/>[Hyeonsik Ham](@hhs0515) |
 | #20           | [Implement MultiLineBlock keyboard listener](User-Story/Implement-MultiLineBlock-keyboard-listener)     |   6 units       | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Hawoo Jung](@howru0321) |
+| #19           | [Make Unordered List to Single block](User-Story/Make Unordered List to Single block)     |   8 units       | 5 units   | 1 | [Donghun Shin](@sdh728)<br/>[Yonghwan Kim](@kyh102824) |
+| #19           | [Make Quote to Single block](User-Story/Make Quote to Single block)     |   8 units       | 5 units   | 1 | [Donghun Shin](@sdh728)<br/>[Yonghwan Kim](@kyh102824) |
 
 
 ## Minutes of Meetings
