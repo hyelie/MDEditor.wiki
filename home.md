@@ -112,7 +112,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #10 , #11          | [Add Markdown(string) to html Util Function](User-Story/Add-Markdown(string)-to-html-Util-Function)     |   1 units       | 1 units   | 1 | [Donghun Shin](@sdh728) |
 
 #### [Iteration 3](Progress Report/Iteration-3-Progress-Report)
-##### User Stroy
+##### User Story
 
 | Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
 | ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
@@ -124,6 +124,10 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #20           | [Implement MultiLineBlock keyboard listener](User-Story/Implement-MultiLineBlock-keyboard-listener)     |   6 units       | 4 units   | 1 | [Hyeonsik Ham](@hhs0515)<br/>[Hawoo Jung](@howru0321) |
 | #19           | [Make Unordered List to Single block](User-Story/Make Unordered List to Single block)     |   8 units       | 5 units   | 1 | [Donghun Shin](@sdh728)<br/>[Yonghwan Kim](@kyh102824) |
 | #19           | [Make Quote to Single block](User-Story/Make Quote to Single block)     |   8 units       | 5 units   | 1 | [Donghun Shin](@sdh728)<br/>[Yonghwan Kim](@kyh102824) |
+
+
+#### [Iteration 4](Progress Report/Iteration-4-Progress-Report)
+##### User Story
 
 
 ## Minutes of Meetings
