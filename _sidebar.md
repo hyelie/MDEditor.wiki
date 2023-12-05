@@ -16,6 +16,7 @@
 - [Iteration 1](Progress%20Report/Iteration-1-Progress-Report)
 - [Iteration 2](Progress%20Report/Iteration-2-Progress-Report)
 - [Iteration 3](Progress%20Report/Iteration-3-Progress-Report)
+- [Iteration 4](Progress%20Report/Iteration-4-Progress-Report)
 
 ##### Minutes of Meetings
 
