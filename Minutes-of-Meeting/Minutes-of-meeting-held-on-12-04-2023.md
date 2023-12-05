@@ -35,7 +35,7 @@ TODO: assigned to each person and issue board
 - Increase test coverage rate
 
 
-- new pair!
+new pair!
   - @hyelie and @sdh728 
   - @hhs0515 and @poodding397 
   - @kyh102824 and @howru0321 
