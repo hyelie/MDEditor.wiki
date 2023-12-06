@@ -37,8 +37,8 @@ TODO: assigned to each person and issue board
 
 new pair!
   - @hyelie and @sdh728 
-  - @hhs0515 and @poodding397 
-  - @kyh102824 and @howru0321 
+  - @hhs0515 and @kyh102824
+  - @poodding397 and @howru0321 
 
 ## Deliverables by next meeting
 12/7 (Thr) 14:00~ @CSE building
