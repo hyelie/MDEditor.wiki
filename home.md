@@ -128,7 +128,12 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 
 #### [Iteration 4](Progress Report/Iteration-4-Progress-Report)
 ##### User Story
-
+| Issue Number | Title                                                                         | Actual  | Estimated | Priority | Author                 |
+| ------------ | ----------------------------------------------------------------------------- | ------- | --------- | -------- | ---------------------- |
+| #37           | [Table parser](User-Story/Table parser)     |   3 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
+| #37           | [Table parser](User-Story/Table parser)     |   3 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
+| #37           | [Table parser](User-Story/Table parser)     |   3 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
+| #37           | [Table parser](User-Story/Table parser)     |   3 units       | 3 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 
 ## Minutes of Meetings
 
