@@ -134,7 +134,6 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #31           | [Multi line block up-down event](User-Story/Multi-line-block-up-down-event)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #38           | [Up/down arrow events on both ends of the block](User-Story/Up-down-arrow-events-on-both-ends-of-the-block)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #40           | [Click again event on blockOnFocus](User-Story/Click-again-event-on-blockOnFocus)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
-| #40           | [Click again event on blockOnFocus](User-Story/Click-again-event-on-blockOnFocus)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #41           | [Uparrow event in toppest block](User-Story/Uparrow-event-in-toppest-block)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 
 ## Minutes of Meetings
