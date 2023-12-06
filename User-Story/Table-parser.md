@@ -1,0 +1,1 @@
+User can type `table` type of markdown string into our editor. Our editor parse it into HTML and user can see rendered table when they focus out of the editor.
