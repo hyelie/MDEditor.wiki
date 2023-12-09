@@ -22,6 +22,7 @@ Author : [이름](@userid)
   - 새 block을 만들었을 때 multiline block으로 입력할 수가 없음
   - list 중간에 다른 값을 넣었을 때 block이 나뉘지 않음
   - 클릭 시 커서 위치가 부정확함
+  - 초기화 시 prefix가 올바르지 않음
 
 ## Meeting Notes
 회의 내용에 관해 작성
