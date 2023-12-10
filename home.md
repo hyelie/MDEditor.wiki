@@ -136,6 +136,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #40           | [Click again event on blockOnFocus](User-Story/Click-again-event-on-blockOnFocus)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #41           | [Cursor stays its position when uparrow event occurs in toppest block](User-Story/Cursor-stays-its-position-when-uparrow-event-occurs-in-toppest block)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #44           | [Newline comes after all blocks on initialization](User-Story/Newline-comes-after-all-blocks-on-initialization)     |   1 units       | 1 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
+| #34           | [Transform between single block and multi block](User-Story/[Transform-between-single-block-and-multi-block)     |   5 units       | 5 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 
 ## Minutes of Meetings
 
