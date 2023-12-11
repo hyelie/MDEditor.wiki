@@ -1,0 +1,1 @@
+When the user hits Enter in the ordered list, the number of prefix increases.
