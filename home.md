@@ -137,6 +137,9 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #41           | [Cursor stays its position when uparrow event occurs in toppest block](User-Story/Cursor-stays-its-position-when-uparrow-event-occurs-in-toppest block)     |   2 units       | 2 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #44           | [Newline comes after all blocks on initialization](User-Story/Newline-comes-after-all-blocks-on-initialization)     |   1 units       | 1 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
 | #34           | [Transform between single block and multi block](User-Story/Transform-between-single-block-and-multi-block)     |   5 units       | 5 units   | 1 | [Hyeli Jeong](@hyelie), [Donghun Shin](@sdh728) |
+| #43           | [Indentation by `enter` in Multi block](User-Story/Indentation-by-enter-in-Multi-block)     |   4 units       | 3 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
+| #43           | [Indentation by `tab` in Multi block](User-Story/Indentation-by-tab-in-Multi-block)     |   3 units       | 3 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
+| #29           | [Ordered list number increases in a new line](User-Story/Ordered-list-number-increases-in-a-new-line)     |   2 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
 
 ## Minutes of Meetings
 
