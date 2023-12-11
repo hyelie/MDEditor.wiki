@@ -15,18 +15,18 @@ Microsoft Teams
 | Yonghwan Kim |     O              |      |
 
 ## Agenda & meeting notes
-- 진행상황
-- 보이는 거 투자하자
-  - 위키 페이지 (iter 4 user story, TDD, user scenario, readme)
-  - PPT
-- 할 일
-  - CSS - @sdh728 
-  - ~~JTextPane 폰트 - @hyelie~~
-  - 테이블 넣기 - @kyh102824 
-  - 테스트 케이스 - @poodding397
-  - 문서 정리 - @howru0321, @hyelie 
-  - caret 오류 - @hhs0515 
-  - multiline에서 newblock 안생김 - @hhs0515 
+- Progress
+- Let’s invest in what we see.
+   - Wiki page (iter 4 user story, TDD, user scenario, readme)
+   -PPT
+- to do
+   - CSS - @sdh728
+   - ~~JTextPane Font - @hyelie~~
+   - Insert table - @kyh102824
+   - Test case - @poodding397
+   - Document organizing - @howru0321, @hyelie
+   - caret error - @hhs0515
+   - newblock does not appear in multiline - @hhs0515
 
 ## Deliverables by next meeting
-12-13-2023 21:00 - 
+12-13-2023 21:00
