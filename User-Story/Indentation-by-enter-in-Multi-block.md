@@ -1,0 +1,1 @@
+If there was an indentation when the user typed an enter in Multilineblock, the next line will maintain the indentation level.
