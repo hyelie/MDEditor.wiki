@@ -26,7 +26,7 @@ Microsoft Teams
   - 테스트 케이스 - @poodding397
   - 문서 정리 - @howru0321
   - caret 오류 - @hhs0515 
-  - multiline에서 newblock 안생김
-  - singleline에서 엔터 쳐짐
+  - multiline에서 newblock 안생김 - @hhs0515 
 
 ## Deliverables by next meeting
+12-13-2023 21:00 - 
