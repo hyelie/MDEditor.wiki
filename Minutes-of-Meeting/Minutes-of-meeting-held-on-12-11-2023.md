@@ -21,7 +21,7 @@ Microsoft Teams
   - PPT
 - 할 일
   - CSS - @sdh728 
-  - ~~JTextPane 폰트 - @hyelie ~~
+  - ~~JTextPane 폰트 - @hyelie~~
   - 테이블 넣기 - @kyh102824 
   - 테스트 케이스 - @poodding397
   - 문서 정리 - @howru0321, @hyelie 
