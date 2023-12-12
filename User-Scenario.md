@@ -38,23 +38,43 @@ There are two ways to select
 
 The selection is made by the type of markdown (headers, BlockQuote, Ordered List, Unordered List, ...).
 
-### Function by type
+### Type distinction
 
-- Headers
-- Ordered List
-    
-    Press Enter at the end of the list to automatically create a new entry in the Ordered List.
-    
-- Unordered List
-    
-    Press Enter at the end of the list to automatically create a new entry in the Unordered List.
-    
-- BlockQuote
+The editor divides the types into two main categories
+
+- Single Block
+    - What's inside a line or block
+    - Plain Texts, Headers, …
+- Multiblock
+    - This is something that consists of multiple blocks together, occupies multiple lines, and forms part of a document
+    - Ordered List. Unordered List, Block Quote, …
 
 ### Modifying
 
 - Only the selected part will be undone, and it will look like a markdown grammar
 - If user select another block after the modification, user can view the rendered text with the modification reflected
+
+### New block
+
+- Single block
+    - Just need to press Enter once
+- Multi block
+    - Press Enter once to create an item, so press it once more in this state
+
+### Multi-block seperate
+
+- When the format of the first or second line is destroyed
+    - All lines are converted to single blocks.
+- When other lines are destroyed
+    - The corresponding line is converted into a single block
+    - If there are more than two lines up or down, it is split into multi blocks
+
+### Caret Position
+
+- The location clicked before focus and the location after focus are the same
+- Move the focus to the optimal caret position by considering the caret position even if you move the focus with the up and down key
+
+⇒ User will not feel uncomfortable with the position of the caret
 
 ---
 
