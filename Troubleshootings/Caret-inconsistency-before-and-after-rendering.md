@@ -1,4 +1,5 @@
 A problem occurs with the caret position in the rendered state and the caret position in the text in the marked down state.
+
 ![image](uploads/2363eb672d27e76031130261a854f011/image.png)
 
 The location of the caret in the rendered state
