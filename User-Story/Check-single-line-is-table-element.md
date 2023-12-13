@@ -7,5 +7,5 @@ Because other multi line blocks prefix is at the first but table is not. And a t
 ```
 like above, line with dash and column elements.
 
-if something is missing above essential two line, all other lines must be transformed to single block line
-So, before implementing table part, check string lines feature.
+if something is missing above essential two line, all other lines must be transformed into single line block.
+So before implementing table part, check string lines feature is needed
