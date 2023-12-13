@@ -57,7 +57,7 @@ There exists an Intellij live editing plugin, but it's actual capablility is far
 We decided to redevelop and refine markdown live editing plugin. With our project, user can view and edit their Markdown documents at the same time easily. Because the Markdown is rendered at the same time as user modifies, they can see immediate changes and improve productivity. Additionally, this plugin may also be useful for those new to Markdown syntax.
 
 ### How to Use
-#TODO : Write after project has become concrete.
+Please see our [README.md](https://csed332.postech.ac.kr/md_editor/md_editor/-/blob/main/README.md?ref_type=heads) file. Instructions for use are described in the Getting Started section of the document.
 
 
 
