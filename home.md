@@ -46,7 +46,7 @@ Every Monday, 21:00 ~ 22:00
 <br>
 
 # Project Description
-This project is a **Markdown Live Editor plugin** in IntelliJ IDEA.
+This project is a **Easy Markdown Editor plugin** in IntelliJ IDEA.
 
 Most developers are familiar with the Markdown language and use it to specify programs. In particular, in the case of GitHub and GitLab, Markdown is an essential language as they also provide a preview of the README.md file.
 
