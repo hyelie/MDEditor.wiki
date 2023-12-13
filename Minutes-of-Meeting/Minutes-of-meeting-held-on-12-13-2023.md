@@ -1,0 +1,34 @@
+## Minutes of Meetings on [MM-DD-YYYY hh:mm ~ hh:mm]
+Author : [Hyeil Jeong](@hyelie)
+
+#### Venue
+장소에 관해 작성
+
+#### Members in Present
+| Name         | Attendance        | Role |
+| ------------ | ----------------- | ---- |
+| Hyeil Jeong  | O or X            |      |
+| Donghun Shin |                   |      |
+| Minsu Sun    |                   |      |
+| Hawoo Jung   |                   |      |
+| Hyeonsik Ham |                   |      |
+| Yonghwan Kim |                   |      |
+
+## Agenda
+- [see problems](https://csed332.postech.ac.kr/md_editor/md_editor/-/wikis/Miscellaneous/Problems%20of%20Original%20plugin)에 적힌 내용은 수식 렌더에 관한 내용인데, 우리가 수식을 다루지 않았기 때문에, 이 부분보다는 내부적으로 불안정하고 터지는 모습을 gif로 따야 할 것 같다.
+- user scenario
+  - 지금은 줄글만 보여주고 있는데, 동작 그 자체를 gif로 따서 보여주면 좋을 것 같다.
+  - 빠진 내용
+    - new block은 있는데, delete block이 없다.
+    - multi-block separate는 있는데, multi-block union은 없다.
+- user story
+  - 이젠 각자 했던 것들 정리해야 합니다...
+  - + documentation에 있는 user story 삭제할까요?
+- test driven development
+  - 어떤 내용을 추가해야 할까요?
+
+## Meeting Notes
+회의 내용에 관해 작성
+
+## Deliverables by next meeting
+다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
