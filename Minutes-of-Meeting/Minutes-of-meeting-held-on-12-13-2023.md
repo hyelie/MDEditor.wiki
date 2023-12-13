@@ -31,14 +31,20 @@ Author : [Hyeil Jeong](@hyelie)
 - 프로젝트 구성도와, 어떤 모듈이 어떻게 동작하는지(전체적인 구조도)를 하나 만들면 좋을 것 같다. 우리가 사용하고 있는 대표적인 변수들(MarkdownEditorImpl, BlockManager, Block, MultilineBlock, SinglelineBlock, Keylistener가 어떠한 방식으로 동작하는지 문서 하나를 파면 좋을 것 같다.
 - issue board에 있는 것들 다 closed로 옮겨야 합니다
 - 최종에는 필요없는 import 없애야 하고, 사용하지 않는 함수 다 없애야 합니다. 패키지 구성도 조금 손봐야 할 것 같고, javadoc을 작성해야 합니다. 커버리지도 나와야 합니다.
-  - 커버리지에서, key listener를 다른 패키지로 빼는 거 어때요?
 
 
 ## Meeting Notes
 - 수정사항
   - 명칭 Easy Markdown Editor로 수정
-- 표
-- 
+- 표 수정 - 
+- 하우 - user scenario
+- 민수 - 테스트 커버리지
+- 용환 - 디자인
+- 혜일 - 코드 및 패키지 다듬기, 자바독
+- 클래스 구조도
+- 기존 에디터 문제점
+- TDD에 어떤 내용?
+- feature에 줄긋기 넣고 이미지 삭제
 
 ## Deliverables by next meeting
 다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
