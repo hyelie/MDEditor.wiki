@@ -2,12 +2,13 @@
 
 ##### Documentations
 
+- [How it works](./How-It-Works)
 - [Development Policy](./Development-Policy)
-- [Troubleshootings](./Troubleshootings)
-- [User Story](./User-Story)
 - [User Scenario](./User-Scenario)
-- [Contract](./Team-Contract)
+- [User Story](./User-Story)
+- [Troubleshootings](./Troubleshootings)
 - [Test Driven Developlemt](./Test-Driven-Development)
+- [Contract](./Team-Contract)
 
 ##### Progress Report
 
