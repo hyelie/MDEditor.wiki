@@ -44,7 +44,7 @@ Author : [Hyeil Jeong](@hyelie)
 - 현식 - 클래스 구조도
 - 혜일 - 기존 에디터 문제점
 - TDD에 어떤 내용?
-- 혜일 - feature에 줄긋기 넣고 이미지 삭제
+- 혜일 - feature에 줄긋기 넣고 이미지 삭제, 리드미와 wiki에서 wysiwyg 삭제
 
 ## Deliverables by next meeting
 다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
