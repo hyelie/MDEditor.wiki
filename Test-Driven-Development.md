@@ -28,3 +28,7 @@ So we used the test coverage supported by IntelliJ.
 
 * Then, IntelliJ make test coverage.
 * You can even extract coverage report.
+
+![image_152](uploads/1b8044a92f618ce03dc05e141b436a7c/image_152.png)
+
+* Our line coverage achieves **over than 90%**, excluding the editor package that handles the GUI.
