@@ -71,6 +71,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 - [User Scenario](./User-Scenario)
 - [Contract](./Team-Contract)
 - [Test Driven Developlemt](./Test-Driven-Development)
+- [How it works](./How-It-Works)
 
 ## Progress Report
 
