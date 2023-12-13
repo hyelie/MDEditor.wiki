@@ -35,7 +35,10 @@ Author : [Hyeil Jeong](@hyelie)
 
 
 ## Meeting Notes
-회의 내용에 관해 작성
+- 수정사항
+  - 명칭 Easy Markdown Editor로 수정
+- 표
+- 
 
 ## Deliverables by next meeting
 다음 미팅 때 논의해야 할 내용이나 다음 미팅 시간 등 작성
