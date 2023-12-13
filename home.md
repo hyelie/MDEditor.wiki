@@ -140,6 +140,8 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #43           | [Indentation by `enter` in Multi block](User-Story/Indentation-by-enter-in-Multi-block)     |   4 units       | 3 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
 | #43           | [Indentation by `tab` in Multi block](User-Story/Indentation-by-tab-in-Multi-block)     |   3 units       | 3 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
 | #29           | [Ordered list number increases in a new line](User-Story/Ordered-list-number-increases-in-a-new-line)     |   2 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
+| #33           | [Remove redundant css tags](User-Story/Remove-redundant-css-tags)     |   4 units       | 2 units   | 1 | [Minsu Sun](@poodding397), [Hawoo Jung](@howru0321) |
+| #36           | [Black&White-box Testcases](User-Story/blacknwhite-box-testcase)     |   8 units       | 4 units   | 1 | [Minsu Sun](@poodding397), [Hawoo Jung](@howru0321) |
 
 ## Minutes of Meetings
 
