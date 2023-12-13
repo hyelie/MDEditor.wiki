@@ -15,6 +15,7 @@ Author : [Hyeil Jeong](@hyelie)
 | Yonghwan Kim |                   |      |
 
 ## Agenda
+- 용훈님 테이블 끝났나요 ?
 - [see problems](https://csed332.postech.ac.kr/md_editor/md_editor/-/wikis/Miscellaneous/Problems%20of%20Original%20plugin)에 적힌 내용은 수식 렌더에 관한 내용인데, 우리가 수식을 다루지 않았기 때문에, 이 부분보다는 내부적으로 불안정하고 터지는 모습을 gif로 따야 할 것 같다.
 - user scenario
   - 지금은 줄글만 보여주고 있는데, 동작 그 자체를 gif로 따서 보여주면 좋을 것 같다.
@@ -26,6 +27,8 @@ Author : [Hyeil Jeong](@hyelie)
   - + documentation에 있는 user story 삭제할까요?
 - test driven development
   - 어떤 내용을 추가해야 할까요?
+- 프로젝트 구성도와, 어떤 모듈이 어떻게 동작하는지(전체적인 구조도)를 하나 만들면 좋을 것 같다. 우리가 사용하고 있는 대표적인 변수들(MarkdownEditorImpl, BlockManager, Block, MultilineBlock, SinglelineBlock, Keylistener가 어떠한 방식으로 동작하는지 문서 하나를 파면 좋을 것 같다.
+- issue board에 있는 것들 다 closed로 옮겨야 합니다
 
 ## Meeting Notes
 회의 내용에 관해 작성
