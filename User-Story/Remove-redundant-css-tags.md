@@ -16,7 +16,7 @@ Previous: redundant css tags(<style> </style>) & weird html tags
         </style>
       </body>
     </html>
-  </body
+  </body>
 </html>
 ```
 
