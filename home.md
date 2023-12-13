@@ -142,6 +142,7 @@ We decided to redevelop and refine markdown live editing plugin. With our projec
 | #29           | [Ordered list number increases in a new line](User-Story/Ordered-list-number-increases-in-a-new-line)     |   2 units       | 2 units   | 1 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
 | #33           | [Remove redundant css tags](User-Story/Remove-redundant-css-tags)     |   4 units       | 2 units   | 1 | [Minsu Sun](@poodding397), [Hawoo Jung](@howru0321) |
 | #36           | [Black&White-box Testcases](User-Story/blacknwhite-box-testcase)     |   8 units       | 4 units   | 1 | [Minsu Sun](@poodding397), [Hawoo Jung](@howru0321) |
+| #47           | [Ordered list number increases in a new line](User-Story/Check-single-line-is-table-element)     |   7 units       | 6 units   | 2 | [Hyeonsik Ham](@hhs0515), [YongHwan Kim](@kyh102824) |
 
 ## Minutes of Meetings
 
