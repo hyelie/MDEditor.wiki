@@ -54,7 +54,7 @@ The editor divides the types into two main categories
 - Only the selected part will be undone, and it will look like a markdown grammar
 - If user select another block after the modification, user can view the rendered text with the modification reflected
 
-### Create block
+### Create new block
 
 - Single block
     - Just need to press Enter once
