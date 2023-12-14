@@ -58,8 +58,10 @@ The editor divides the types into two main categories
 
 - Single block
     - Just need to press Enter once
+    ![Create_new_block-single_block](uploads/b9c7e0aa84d09f0ae7830681ad8b4623/Create_new_block-single_block.gif)
 - Multi block
     - Press Enter once to create an item, so press it once more in this state
+    ![Create_new_block-multi_block](uploads/327001963bec8a483cef95df0283403e/Create_new_block-multi_block.gif)
 
 ### Delete block
 
