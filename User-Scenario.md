@@ -99,6 +99,7 @@ The editor divides the types into two main categories
 - Move the focus to the optimal caret position by considering the caret position even if you move the focus with the up and down key
 
 ⇒ User will not feel uncomfortable with the position of the caret
+![Caret_Position](uploads/47472c709e630eafcac2113f83d4ce7d/Caret_Position.gif)
 
 ---
 
