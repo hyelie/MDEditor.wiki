@@ -5,7 +5,6 @@
 - [How it works](./How-It-Works)
 - [Development Policy](./Development-Policy)
 - [User Scenario](./User-Scenario)
-- [User Story](./User-Story)
 - [Troubleshootings](./Troubleshootings)
 - [Test Driven Developlemt](./Test-Driven-Development)
 - [Contract](./Team-Contract)
