@@ -16,7 +16,7 @@ For users who are not yet familiar with markdown grammar, it is an editor develo
 ## How to open Editor
 
 Simply open the .md file in the project to which the plugin is applied, and the Editor tab is automatically formed at the bottom.
-
+![How_to_open_Editor](uploads/b3a5f985296c19e4131a73923198f582/How_to_open_Editor.gif)
 ---
 
 ## Synchronization between Editor and File
@@ -93,4 +93,4 @@ The editor divides the types into two main categories
 ## How to Save
 
 If user move the tab to an existing .md file, close the tab, or terminate the project, the modifications are automatically applied to the .md file.
-=>User doesn't have to think about the storage at all!
+=>User doesn't have to think about the storage at all!![How_to_open_Editor](uploads/ed3c3f9c036b3b5bafb0df9f561e8716/How_to_open_Editor.gif)
