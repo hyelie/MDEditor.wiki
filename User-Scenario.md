@@ -67,9 +67,11 @@ The editor divides the types into two main categories
 
 - Single block
     - Press the delete button while the content has been erased
+    ![Delete_block_-_single_block](uploads/5beddb94b4b2f2d784972f74f02e58d3/Delete_block_-_single_block.gif)
 - Multi block
     - To delete each item, delete the contents of the item and press the delete button
     - Clear all contents and press delete button to delete the entire block
+    ![Delete_block_-_multi_block](uploads/67da168c7d7fb25fbe8ad487d76c3c8f/Delete_block_-_multi_block.gif)
 
 ### Multi-block seperate
 
