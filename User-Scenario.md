@@ -24,7 +24,7 @@ Simply open the .md file in the project to which the plugin is applied, and the 
 Editor, .md files are modified whenever user move the tab.
 
 ⇒User does not have to consider this part separately.
-
+![Synchronization_between_Editor_and_File](uploads/e6abbbca10eb10d9b5a2b0056b02187e/Synchronization_between_Editor_and_File.gif)
 ---
 
 ## Modifying with Editor
