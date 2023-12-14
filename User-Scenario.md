@@ -84,10 +84,14 @@ The editor divides the types into two main categories
 - When other lines are destroyed
     - The corresponding line is converted into a single block
     - If there are more than two lines up or down, it is split into multi blocks
+    
+    ![Multi-block_seperate](uploads/35db4715b4512978dd8b97a2e951004d/Multi-block_seperate.gif)
 
 ### Single-block merge
 
 - If there are consecutive single blocks, merge all those blocks into one multi block
+
+![Single-block_merge](uploads/968a6ccc68dce7acdadce6812a5ba0a2/Single-block_merge.gif)
 
 ### Caret Position
 
