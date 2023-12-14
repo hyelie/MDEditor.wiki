@@ -4,6 +4,6 @@ Problem: But when testing the key listeners in SingleLineBlock.java or MultiLine
 
 Solution: Retrieve direct key listeners from block and call the key listener with event we want to test.
 
-![Screenshot_2023-12-14_at_2.17.20_PM](uploads/f6b6556a3ee15e7917012ac1bcc90825/Screenshot_2023-12-14_at_2.17.20_PM.png)
-
 ![Screenshot_2023-12-14_at_2.16.53_PM](uploads/74a487b1fc2243fc4a4e604f328997d1/Screenshot_2023-12-14_at_2.16.53_PM.png)
+
+![Screenshot_2023-12-14_at_2.17.59_PM](uploads/8b649d2ce2f84ec6b67bcf311fa96227/Screenshot_2023-12-14_at_2.17.59_PM.png)
