@@ -37,7 +37,7 @@ There are two ways to select
 - Move to the desired part via the up and down arrow keys
 
 The selection is made by the type of markdown (headers, BlockQuote, Ordered List, Unordered List, ...).
-
+{{How to select the part that user want to modify.gif}}
 ### Type distinction
 
 The editor divides the types into two main categories
