@@ -68,7 +68,6 @@ Please see our [README.md](https://csed332.postech.ac.kr/md_editor/md_editor/-/b
 - [How it works](./How-It-Works)
 - [Development Policy](./Development-Policy)
 - [User Scenario](./User-Scenario)
-- [User Story](./User-Story)
 - [Troubleshootings](./Troubleshootings)
 - [Test Driven Developlemt](./Test-Driven-Development)
 - [Contract](./Team-Contract)
