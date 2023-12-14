@@ -37,7 +37,7 @@ There are two ways to select
 - Move to the desired part via the up and down arrow keys
 
 The selection is made by the type of markdown (headers, BlockQuote, Ordered List, Unordered List, ...).
-{{How to select the part that user want to modify.gif}}
+![How_to_select_the_part_that_user_want_to_modify](uploads/936e89776c30e0ec4ad695dee50ad981/How_to_select_the_part_that_user_want_to_modify.gif)
 ### Type distinction
 
 The editor divides the types into two main categories
@@ -93,4 +93,4 @@ The editor divides the types into two main categories
 ## How to Save
 
 If user move the tab to an existing .md file, close the tab, or terminate the project, the modifications are automatically applied to the .md file.
-=>User doesn't have to think about the storage at all!![How_to_open_Editor](uploads/ed3c3f9c036b3b5bafb0df9f561e8716/How_to_open_Editor.gif)
+=>User doesn't have to think about the storage at all!![How_to_open_Editor]
