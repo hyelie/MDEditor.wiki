@@ -54,6 +54,13 @@ The editor divides the types into two main categories
 - Only the selected part will be undone, and it will look like a markdown grammar
 - If user select another block after the modification, user can view the rendered text with the modification reflected
 
+### Create block
+
+- Single block
+    - Just need to press Enter once
+- Multi block
+    - Press Enter once to create an item, so press it once more in this state
+
 ### Delete block
 
 - Single block
@@ -61,13 +68,6 @@ The editor divides the types into two main categories
 - Multi block
     - To delete each item, delete the contents of the item and press the delete button
     - Clear all contents and press delete button to delete the entire block
-
-### Delete block
-
-- Single block
-    - Just need to press Enter once
-- Multi block
-    - Press Enter once to create an item, so press it once more in this state
 
 ### Multi-block seperate
 
