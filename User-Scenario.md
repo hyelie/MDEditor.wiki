@@ -61,16 +61,19 @@ The editor divides the types into two main categories
     ![Create_new_block-single_block](uploads/b9c7e0aa84d09f0ae7830681ad8b4623/Create_new_block-single_block.gif)
 - Multi block
     - Press Enter once to create an item, so press it once more in this state
+    
     ![Create_new_block-multi_block](uploads/327001963bec8a483cef95df0283403e/Create_new_block-multi_block.gif)
 
 ### Delete block
 
 - Single block
     - Press the delete button while the content has been erased
+    
     ![Delete_block_-_single_block](uploads/5beddb94b4b2f2d784972f74f02e58d3/Delete_block_-_single_block.gif)
 - Multi block
     - To delete each item, delete the contents of the item and press the delete button
     - Clear all contents and press delete button to delete the entire block
+    
     ![Delete_block_-_multi_block](uploads/67da168c7d7fb25fbe8ad487d76c3c8f/Delete_block_-_multi_block.gif)
 
 ### Multi-block seperate
