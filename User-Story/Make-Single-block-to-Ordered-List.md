@@ -1,0 +1,1 @@
+* make Single block to Oredered List block if the prefix "1. / 2. / 3. / ..." is shown in single block.

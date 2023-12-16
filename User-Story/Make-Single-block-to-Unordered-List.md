@@ -1,0 +1,1 @@
+* make Single block to Unoredered List block if the prefix "-" is shown in single block.

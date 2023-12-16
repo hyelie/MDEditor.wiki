@@ -1,0 +1,2 @@
+Initialize the block list in blockmanager with file contents when converting the tab between original tab and our editor tab
+![Screen_Recording_2023-11-30_at_11.40.44_AM](uploads/bc8cd158ce908778f21afbd82c160a43/Screen_Recording_2023-11-30_at_11.40.44_AM.gif)

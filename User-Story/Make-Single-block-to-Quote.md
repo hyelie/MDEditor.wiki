@@ -1,0 +1,1 @@
+* make Single block to Quote block if the prefix "\>" is shown in single block.

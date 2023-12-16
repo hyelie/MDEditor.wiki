@@ -1,0 +1,2 @@
+- Make Ordered List to Single block(Text) when the prefix "1. / 2. / 3. ..." is deleted
+- Make Ordered List to Single block(Text) when "Enter" has entered with the prefix "1. / 2. / 3. / ..." but empty text.

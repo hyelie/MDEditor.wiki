@@ -1,0 +1,2 @@
+- Add Commonmark Library
+- add stringToHtml function that translate Markdown to html

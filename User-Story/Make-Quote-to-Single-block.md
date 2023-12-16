@@ -1,0 +1,3 @@
+- Make Unordered List to Single block(Text) when the prefix "\>" is deleted
+- Make Unordered List to Single block(Text) when "Enter" has entered with the prefix "\>" but empty text.
+- on this implement, the "nested quote" is ignored.
